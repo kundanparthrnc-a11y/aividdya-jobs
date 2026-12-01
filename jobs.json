@@ -1,7 +1,103 @@
 {
- "updated_at": "2026-11-30T09:36:11+00:00",
- "count": 80,
+ "updated_at": "2026-12-01T17:08:35+00:00",
+ "count": 82,
  "jobs": [
+  {
+   "id": "az_5984345045",
+   "title": "ABB Talent Pool(Unpause - Returnee program) - Technology and Data Science",
+   "company": "ABB",
+   "location": "Bangalore, Karnataka, India",
+   "type": "",
+   "posted": "2026-12-01",
+   "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries outrun - leaner and cleaner. Here, progress is an expectation - for you, your team, and the world. As a global market leader, we'll give you what you need to make it happen. It won't always be easy, growing takes grit. But at ABB, you'll never run alone. Run what runs the world. This Position …",
+   "apply_url": "https://www.adzuna.in/land/ad/5984345045?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=C836D681B5C095C0CC8C578ECD04CBFC71D5D1FB",
+   "source": "Adzuna",
+   "category": "data scientist"
+  },
+  {
+   "id": "az_5984344878",
+   "title": "IT&D Data Engineering Senior Manager",
+   "company": "Reckitt",
+   "location": "Hyderabad, Telangana, India",
+   "type": "",
+   "posted": "2026-12-01",
+   "description": "This job is with Reckitt, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. We are Reckitt Home to the world's best loved and trusted hygiene, health, and nutrition brands. Our purpose defines why we exist: to protect, heal and nurture in the relentless pursuit of a cleaner, healthier world. We are a global team united by this purpose. Join us in our fight to make access to the highest qual…",
+   "apply_url": "https://www.adzuna.in/land/ad/5984344878?se=qj6s1ant8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=B368CA06DB71A07811F427C8E0F5CE30FE47A0CE",
+   "source": "Adzuna",
+   "category": "data engineer"
+  },
+  {
+   "id": "az_5984345044",
+   "title": "Senior Data Science Engineer",
+   "company": "MSCI",
+   "location": "Pune, Maharashtra, India",
+   "type": "",
+   "posted": "2026-12-01",
+   "description": "This job is with MSCI, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Your Team Responsibilities: MSCI Data Tech - Data Science is a central team responsible for building and managing data-centric and AI-driven applications and capabilities that support all major business verticals across the firm, including ESG, Index, Analytics, and Real Estate . The team enables high-quality financial…",
+   "apply_url": "https://www.adzuna.in/land/ad/5984345044?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=CBE4B4D7D718162DDC93CA65B5BB5B797E32E488",
+   "source": "Adzuna",
+   "category": "data scientist"
+  },
+  {
+   "id": "az_5984345358",
+   "title": "Talent Pool -FP&A- Data Scientist / Analytics Specialist / Data & AI Specialist",
+   "company": "ABB",
+   "location": "Bangalore, Karnataka, India",
+   "type": "",
+   "posted": "2026-12-01",
+   "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries outrun - leaner and cleaner. Here, progress is an expectation - for you, your team, and the world. As a global market leader, we'll give you what you need to make it happen. It won't always be easy, growing takes grit. But at ABB, you'll never run alone. Run what runs the world. This Position …",
+   "apply_url": "https://www.adzuna.in/land/ad/5984345358?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=948261996114F2BE8E10AD646882485D437060C6",
+   "source": "Adzuna",
+   "category": "data scientist"
+  },
+  {
+   "id": "az_5984345256",
+   "title": "Senior Data Engineer II",
+   "company": "Elsevier",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-12-01",
+   "description": "This job is with Elsevier, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Senior Data Engineer II - Search and AI Platform Are you a Senior Data Engineer II looking for an innovative role? Do you enjoy being part of a team that works with a diverse range of technology? About our Team: - The Search and AI Platform is Elsevier's agentic data platform which powers products such as LeapSpace…",
+   "apply_url": "https://www.adzuna.in/land/ad/5984345256?se=qj6s1ant8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=E65ED240DEBFA3172D4AC6D41368251FE31CBDBC",
+   "source": "Adzuna",
+   "category": "data engineer"
+  },
+  {
+   "id": "az_5984345002",
+   "title": "IT Enterprise Architecture Automation Data & AI Engineer",
+   "company": "Gilead Sciences Inc.",
+   "location": "Bangalore, Karnataka, India",
+   "type": "",
+   "posted": "2026-12-01",
+   "description": "This job is with Gilead Sciences Inc., an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At Gilead, we're creating a healthier world for all people. For more than 35 years, we've tackled diseases such as HIV, viral hepatitis, COVID-19 and cancer - working relentlessly to develop therapies that help improve lives and to ensure access to these therapies across the globe. We continue to fight …",
+   "apply_url": "https://www.adzuna.in/land/ad/5984345002?se=qj6s1ant8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=3CA9E103E459E7931B87B5006D388460B4DB5D4B",
+   "source": "Adzuna",
+   "category": "data engineer"
+  },
+  {
+   "id": "az_5984346151",
+   "title": "Data Science and AI Engineering Lead​, VP",
+   "company": "Deutsche Bank",
+   "location": "Pune, Maharashtra, India",
+   "type": "contract",
+   "posted": "2026-12-01",
+   "description": "This job is with Deutsche Bank, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Position Overview Driving the creation of new AI solutions for Chief Strategy & Innovation Office(CSIO). We are seeking an AI Engineer with more than 18 years of experience who will stand at the forefront of innovation, architecting, developing, and deploying groundbreaking AI solutions that redefine what's po…",
+   "apply_url": "https://www.adzuna.in/land/ad/5984346151?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=07943D67C54B5AFEA103B3C661C1F7448AF7B687",
+   "source": "Adzuna",
+   "category": "data scientist"
+  },
+  {
+   "id": "az_5984344908",
+   "title": "IT INFRASTRUCTURE ANALYST I",
+   "company": "TE Connectivity",
+   "location": "Bangalore, Karnataka, India",
+   "type": "",
+   "posted": "2026-12-01",
+   "description": "This job is with TE Connectivity, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Overview The pace of innovation in artificial intelligence, machine learning, and advanced analytics continues to accelerate, and the Data and Device…",
+   "apply_url": "https://www.adzuna.in/land/ad/5984344908?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=C68130215578D5F2D1A13ACFAD325D6338C3E74D",
+   "source": "Adzuna",
+   "category": "data scientist"
+  },
   {
    "id": "az_5981200228",
    "title": "Data Analyst",
@@ -27,6 +123,18 @@
    "category": "generative ai engineer"
   },
   {
+   "id": "az_5980863822",
+   "title": "Associate Specialist Data Science",
+   "company": "MSD",
+   "location": "Pune, Maharashtra, India",
+   "type": "",
+   "posted": "2026-11-27",
+   "description": "This job is with MSD, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Job Description Associate Specialist - Data Science At our company, we are leveraging analytics and technology as we invent for life on behalf of patients around the world. Our Digital Human Health (DHH) organization brings this purpose to life by transforming how we understand patients, markets, customers, and brands, …",
+   "apply_url": "https://www.adzuna.in/land/ad/5980863822?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=A2DF30CB65697F8B82A4D80211DBE9FE435D3DF3",
+   "source": "Adzuna",
+   "category": "data scientist"
+  },
+  {
    "id": "az_5978873996",
    "title": "DATA SCIENTIST II",
    "company": "TE Connectivity",
@@ -34,7 +142,7 @@
    "type": "",
    "posted": "2026-11-26",
    "description": "This job is with TE Connectivity, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Overview We are seeking a motivated and analytical Junior Data Scientist to support machine learning, analytics, and AI-driven initiatives. The ideal…",
-   "apply_url": "https://www.adzuna.in/land/ad/5978873996?se=CN4D-3np8RGKrPVpM979qw&utm_medium=api&utm_source=76e676fd&v=CFCE6C01CFD1FE921A3659FF79C026543C62CE83",
+   "apply_url": "https://www.adzuna.in/land/ad/5978873996?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=CFCE6C01CFD1FE921A3659FF79C026543C62CE83",
    "source": "Adzuna",
    "category": "data scientist"
   },
@@ -70,7 +178,7 @@
    "type": "",
    "posted": "2026-11-24",
    "description": "This job is with S&P Global, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. About the Role: Grade Level (for internal use): 11 S&P Dow Jones Indices The Role: Lead, Data Engineering We are seeking a hands-on Senior Data Engineer / Data Platform Lead to support our offshore team in India. This role focuses on executing data pipeline onboarding, migration, and support activities within our…",
-   "apply_url": "https://www.adzuna.in/land/ad/5976873818?se=KsrMCvTn8RG8veSj4TkfCw&utm_medium=api&utm_source=76e676fd&v=FEBB861BB8FA16CC6CBEAFA12EED9186F1F875C4",
+   "apply_url": "https://www.adzuna.in/land/ad/5976873818?se=qj6s1ant8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=FEBB861BB8FA16CC6CBEAFA12EED9186F1F875C4",
    "source": "Adzuna",
    "category": "data engineer"
   },
@@ -82,7 +190,7 @@
    "type": "",
    "posted": "2026-11-24",
    "description": "This job is with S&P Global, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. About the Role: Grade Level (for internal use): 09 AI Data Engineer Role Overview The AI Data Engineer will specialize in building and optimizing machine learning data pipelines, focusing on AI model tracking, lifecycle management, and integration with AI governance systems. This role combines data engineering ex…",
-   "apply_url": "https://www.adzuna.in/land/ad/5976873825?se=Bo33Q7To8RGA3u67m8b2Fw&utm_medium=api&utm_source=76e676fd&v=B95549BA07B977664FA80FD76E49F0478206244E",
+   "apply_url": "https://www.adzuna.in/land/ad/5976873825?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=B95549BA07B977664FA80FD76E49F0478206244E",
    "source": "Adzuna",
    "category": "data scientist"
   },
@@ -217,6 +325,18 @@
    "apply_url": "https://www.adzuna.in/details/5973146831?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "machine learning engineer"
+  },
+  {
+   "id": "az_5972928714",
+   "title": "Sr Data Scientist- Digital Assets/ Blockchain",
+   "company": "Moody's",
+   "location": "Bangalore, Karnataka, India",
+   "type": "",
+   "posted": "2026-11-20",
+   "description": "This job is with Moody's, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At Moody's, we unite the brightest minds to turn today’s risks into tomorrow’s opportunities. We do this by striving to create an inclusive environment where everyone feels welcome to be who they are—with the freedom to exchange ideas, think innovatively, and listen to each other and customers in meaningful ways. Mo…",
+   "apply_url": "https://www.adzuna.in/land/ad/5972928714?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=14B6758963F801171152F949492B22D79F222967",
+   "source": "Adzuna",
+   "category": "data scientist"
   },
   {
    "id": "az_5970787176",
@@ -435,18 +555,6 @@
    "category": "data analyst"
   },
   {
-   "id": "az_5949925780",
-   "title": "ABB Talent Pool(Unpause - Returnee program) - Technology and Data Science",
-   "company": "ABB",
-   "location": "Bangalore, Karnataka, India",
-   "type": "",
-   "posted": "2026-11-02",
-   "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries outrun - leaner and cleaner. Here, progress is an expectation - for you, your team, and the world. As a global market leader, we'll give you what you need to make it happen. It won't always be easy, growing takes grit. But at ABB, you'll never run alone. Run what runs the world. This Position …",
-   "apply_url": "https://www.adzuna.in/land/ad/5949925780?se=hDb0fvLX8RGtDZBIyhV77A&utm_medium=api&utm_source=76e676fd&v=A0F405794B06649963A3DB834583D47F868B0008",
-   "source": "Adzuna",
-   "category": "data scientist"
-  },
-  {
    "id": "az_5950768619",
    "title": "Data Engineer",
    "company": "Next-Link",
@@ -469,18 +577,6 @@
    "apply_url": "https://www.adzuna.in/land/ad/5948620093?se=aM_JkmDW8RGGCOFuy44SDg&utm_medium=api&utm_source=76e676fd&v=77F436B0D0417DA08C47D198B9A3A5B5934A8692",
    "source": "Adzuna",
    "category": "mlops engineer"
-  },
-  {
-   "id": "az_5948619915",
-   "title": "IT&D Data Engineering Senior Manager",
-   "company": "Reckitt",
-   "location": "Hyderabad, Telangana, India",
-   "type": "",
-   "posted": "2026-11-01",
-   "description": "This job is with Reckitt, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. We are Reckitt Home to the world's best loved and trusted hygiene, health, and nutrition brands. Our purpose defines why we exist: to protect, heal and nurture in the relentless pursuit of a cleaner, healthier world. We are a global team united by this purpose. Join us in our fight to make access to the highest qual…",
-   "apply_url": "https://www.adzuna.in/land/ad/5948619915?se=aO-Pk2DW8RGRQOLR_vdAhg&utm_medium=api&utm_source=76e676fd&v=F9E1D56732E5585997997B41FD4B977724E20F25",
-   "source": "Adzuna",
-   "category": "data engineer"
   },
   {
    "id": "az_5948620232",
@@ -747,18 +843,6 @@
    "category": "data analyst"
   },
   {
-   "id": "az_5940684066",
-   "title": "Senior Data Science Engineer",
-   "company": "MSCI",
-   "location": "Pune, Maharashtra, India",
-   "type": "",
-   "posted": "2026-10-24",
-   "description": "This job is with MSCI, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Your Team Responsibilities: MSCI Data Tech - Data Science is a central team responsible for building and managing data-centric and AI-driven applications and capabilities that support all major business verticals across the firm, including ESG, Index, Analytics, and Real Estate . The team enables high-quality financial…",
-   "apply_url": "https://www.adzuna.in/land/ad/5940684066?se=dG2MfynX8RGbLoEdDZpMAw&utm_medium=api&utm_source=76e676fd&v=28AB25E5974358A0CE90C6B972B006B261618E95",
-   "source": "Adzuna",
-   "category": "data scientist"
-  },
-  {
    "id": "az_5939602452",
    "title": "Machine learning engineer",
    "company": "Trigent Software Private Limited",
@@ -901,66 +985,6 @@
    "apply_url": "https://www.adzuna.in/details/5931146797?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "mlops engineer"
-  },
-  {
-   "id": "az_5931624206",
-   "title": "Talent Pool -FP&A- Data Scientist / Analytics Specialist / Data & AI Specialist",
-   "company": "ABB",
-   "location": "Bangalore, Karnataka, India",
-   "type": "",
-   "posted": "2026-10-17",
-   "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries outrun - leaner and cleaner. Here, progress is an expectation - for you, your team, and the world. As a global market leader, we'll give you what you need to make it happen. It won't always be easy, growing takes grit. But at ABB, you'll never run alone. Run what runs the world. This Position …",
-   "apply_url": "https://www.adzuna.in/land/ad/5931624206?se=hDb0fvLX8RGtDZBIyhV77A&utm_medium=api&utm_source=76e676fd&v=210CEBDE7195021B094F8E89162B6EE2782F0BDC",
-   "source": "Adzuna",
-   "category": "data scientist"
-  },
-  {
-   "id": "az_5930601927",
-   "title": "Data Analyst",
-   "company": "GoTymeX",
-   "location": "India, India",
-   "type": "",
-   "posted": "2026-10-16",
-   "description": "Description About This Role: We’re looking for a Data Analyst who’s excited to dig into the numbers, uncover insights, and help the business make smarter decisions. In this role, you’ll partner with teams across the company to understand their questions, explore the data, and turn your findings into clear, practical recommendations. While your main focus will be analysis and storytelling, you’ll also bring solid technical skills to the table — helping us build reliable datasets, improve reporti…",
-   "apply_url": "https://www.adzuna.in/details/5930601927?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data analyst"
-  },
-  {
-   "id": "az_5929772271",
-   "title": "Python Developer",
-   "company": "SL Business Solutions",
-   "location": "India, India",
-   "type": "",
-   "posted": "2026-10-16",
-   "description": "About the Opportunity A fast-growing technology consultancy in the enterprise software and digital transformation space, we build scalable, secure, and high-performance Python applications for global clients across fintech, SaaS, and logistics. Our engineers work directly with product teams to ship clean, testable, and maintainable code — leveraging modern Python frameworks, cloud-native patterns, and DevOps tooling to deliver business value at speed. Role & Responsibilities Design, develop, an…",
-   "apply_url": "https://www.adzuna.in/details/5929772271?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "python developer"
-  },
-  {
-   "id": "az_5930111028",
-   "title": "Data Engineer, IN Data Engineering & Analytics",
-   "company": "Amazon",
-   "location": "Bangalore, Karnataka, India",
-   "type": "",
-   "posted": "2026-10-16",
-   "description": "Description Amazon IN Platform Development team is looking to hire a rock star Data/BI Engineer to build for pan Amazon India businesses. Amazon India is at the core of hustle @ Amazon WW today and the team is charted with democratizing data access for the entire marketplace & add productivity. That translates to owning the processing of every Amazon India transaction, for which the team is organized to have dedicated business owners & processes for each focus area. The Data Engineer will play …",
-   "apply_url": "https://www.adzuna.in/details/5930111028?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data engineer"
-  },
-  {
-   "id": "az_5929772252",
-   "title": "DATA ANALYST",
-   "company": "ALTRAIZE",
-   "location": "Bangalore, Karnataka, India",
-   "type": "permanent",
-   "posted": "2026-10-16",
-   "description": "Job Summary We are seeking a detail-oriented and analytical Data Analyst to support our manufacturing operations by collecting, analyzing, and interpreting production data. The ideal candidate will work closely with production, quality, maintenance, and supply chain teams to identify trends, improve operational efficiency, reduce costs, and support data-driven decision-making. Key Responsibilities Collect, clean, and analyze manufacturing and production data from multiple sources. Develop dashb…",
-   "apply_url": "https://www.adzuna.in/details/5929772252?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data analyst"
   }
  ]
 }
