@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T17:08:35+00:00",
- "count": 82,
+ "updated_at": "2026-12-02T22:31:21+00:00",
+ "count": 83,
  "jobs": [
   {
    "id": "az_5984345045",
@@ -10,7 +10,7 @@
    "type": "",
    "posted": "2026-12-01",
    "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries outrun - leaner and cleaner. Here, progress is an expectation - for you, your team, and the world. As a global market leader, we'll give you what you need to make it happen. It won't always be easy, growing takes grit. But at ABB, you'll never run alone. Run what runs the world. This Position …",
-   "apply_url": "https://www.adzuna.in/land/ad/5984345045?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=C836D681B5C095C0CC8C578ECD04CBFC71D5D1FB",
+   "apply_url": "https://www.adzuna.in/land/ad/5984345045?se=Gt0iGKDu8RGae8sIyluaHA&utm_medium=api&utm_source=76e676fd&v=C836D681B5C095C0CC8C578ECD04CBFC71D5D1FB",
    "source": "Adzuna",
    "category": "data scientist"
   },
@@ -34,7 +34,7 @@
    "type": "",
    "posted": "2026-12-01",
    "description": "This job is with MSCI, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Your Team Responsibilities: MSCI Data Tech - Data Science is a central team responsible for building and managing data-centric and AI-driven applications and capabilities that support all major business verticals across the firm, including ESG, Index, Analytics, and Real Estate . The team enables high-quality financial…",
-   "apply_url": "https://www.adzuna.in/land/ad/5984345044?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=CBE4B4D7D718162DDC93CA65B5BB5B797E32E488",
+   "apply_url": "https://www.adzuna.in/land/ad/5984345044?se=Gt0iGKDu8RGae8sIyluaHA&utm_medium=api&utm_source=76e676fd&v=CBE4B4D7D718162DDC93CA65B5BB5B797E32E488",
    "source": "Adzuna",
    "category": "data scientist"
   },
@@ -82,7 +82,7 @@
    "type": "contract",
    "posted": "2026-12-01",
    "description": "This job is with Deutsche Bank, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Position Overview Driving the creation of new AI solutions for Chief Strategy & Innovation Office(CSIO). We are seeking an AI Engineer with more than 18 years of experience who will stand at the forefront of innovation, architecting, developing, and deploying groundbreaking AI solutions that redefine what's po…",
-   "apply_url": "https://www.adzuna.in/land/ad/5984346151?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=07943D67C54B5AFEA103B3C661C1F7448AF7B687",
+   "apply_url": "https://www.adzuna.in/land/ad/5984346151?se=Gt0iGKDu8RGae8sIyluaHA&utm_medium=api&utm_source=76e676fd&v=07943D67C54B5AFEA103B3C661C1F7448AF7B687",
    "source": "Adzuna",
    "category": "data scientist"
   },
@@ -95,6 +95,42 @@
    "posted": "2026-12-01",
    "description": "This job is with TE Connectivity, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Overview The pace of innovation in artificial intelligence, machine learning, and advanced analytics continues to accelerate, and the Data and Device…",
    "apply_url": "https://www.adzuna.in/land/ad/5984344908?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=C68130215578D5F2D1A13ACFAD325D6338C3E74D",
+   "source": "Adzuna",
+   "category": "data scientist"
+  },
+  {
+   "id": "az_5984345325",
+   "title": "Senior Machine Learning Engineer",
+   "company": "S&P Global",
+   "location": "Hyderabad, Telangana, India",
+   "type": "",
+   "posted": "2026-12-01",
+   "description": "This job is with S&P Global, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. About the Role: Grade Level (for internal use): 03 Who We Are- Kensho is S&P Global's hub for AI innovation and transformation . With expertise in Machine Learning and data discovery, we develop and deploy novel solutions for S&P Global and its customers worldwide. Our solutions help businesses harness the power …",
+   "apply_url": "https://www.adzuna.in/land/ad/5984345325?se=ItxYF6Du8RGIkosVm9iPbA&utm_medium=api&utm_source=76e676fd&v=5DD19FBDCE8F11A4ABCCAD9FCF323F8691453F24",
+   "source": "Adzuna",
+   "category": "machine learning engineer"
+  },
+  {
+   "id": "az_5984345039",
+   "title": "SR. DATA SCIENTIST",
+   "company": "TE Connectivity",
+   "location": "Bangalore, Karnataka, India",
+   "type": "",
+   "posted": "2026-12-01",
+   "description": "This job is with TE Connectivity, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Overview We are looking for a Senior Data Scientist with a strong foundation in data science, machine learning, and AI who has a proven record of del…",
+   "apply_url": "https://www.adzuna.in/land/ad/5984345039?se=Gt0iGKDu8RGae8sIyluaHA&utm_medium=api&utm_source=76e676fd&v=D627EC687F64DCB1FC36D8B1DF595E222859C825",
+   "source": "Adzuna",
+   "category": "data scientist"
+  },
+  {
+   "id": "az_5984345366",
+   "title": "Senior Data Scientist I",
+   "company": "Elsevier",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-12-01",
+   "description": "This job is with Elsevier, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Senior Data Scientist I Are you interested in working with data and analytics to solve problems? Are you interested in bringing your Gen AI, Machine Learning and NLP expertise to projects? About our Team:- Data Science Global Operations team works with a focus on Generative AI, Machine Learning, Natural Language Pr…",
+   "apply_url": "https://www.adzuna.in/land/ad/5984345366?se=Gt0iGKDu8RGae8sIyluaHA&utm_medium=api&utm_source=76e676fd&v=84ABA1EF1136B1063817BEA561F890B772D204A0",
    "source": "Adzuna",
    "category": "data scientist"
   },
@@ -334,7 +370,7 @@
    "type": "",
    "posted": "2026-11-20",
    "description": "This job is with Moody's, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At Moody's, we unite the brightest minds to turn today’s risks into tomorrow’s opportunities. We do this by striving to create an inclusive environment where everyone feels welcome to be who they are—with the freedom to exchange ideas, think innovatively, and listen to each other and customers in meaningful ways. Mo…",
-   "apply_url": "https://www.adzuna.in/land/ad/5972928714?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=14B6758963F801171152F949492B22D79F222967",
+   "apply_url": "https://www.adzuna.in/land/ad/5972928714?se=Gt0iGKDu8RGae8sIyluaHA&utm_medium=api&utm_source=76e676fd&v=14B6758963F801171152F949492B22D79F222967",
    "source": "Adzuna",
    "category": "data scientist"
   },
@@ -577,18 +613,6 @@
    "apply_url": "https://www.adzuna.in/land/ad/5948620093?se=aM_JkmDW8RGGCOFuy44SDg&utm_medium=api&utm_source=76e676fd&v=77F436B0D0417DA08C47D198B9A3A5B5934A8692",
    "source": "Adzuna",
    "category": "mlops engineer"
-  },
-  {
-   "id": "az_5948620232",
-   "title": "Senior Machine Learning Engineer",
-   "company": "S&P Global",
-   "location": "Hyderabad, Telangana, India",
-   "type": "",
-   "posted": "2026-11-01",
-   "description": "This job is with S&P Global, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. About the Role: Grade Level (for internal use): 03 Who We Are- Kensho is S&P Global's hub for AI innovation and transformation . With expertise in Machine Learning and data discovery, we develop and deploy novel solutions for S&P Global and its customers worldwide. Our solutions help businesses harness the power …",
-   "apply_url": "https://www.adzuna.in/land/ad/5948620232?se=arVTlGDW8RGzkfY_QG7FnA&utm_medium=api&utm_source=76e676fd&v=D9851B7B4194ACE6B007BBD53362558DCFC13958",
-   "source": "Adzuna",
-   "category": "machine learning engineer"
   },
   {
    "id": "az_5947942656",
@@ -973,18 +997,6 @@
    "apply_url": "https://www.adzuna.in/details/5932564470?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "python developer"
-  },
-  {
-   "id": "az_5931146797",
-   "title": "MLOps ENGINEER",
-   "company": "Vrinda International",
-   "location": "Delhi, India, India",
-   "type": "permanent",
-   "posted": "2026-10-17",
-   "description": "MLOps Engineer Summary We are seeking a skilled MLOps Engineer to join our IT Services team, where you will play a pivotal role in bridging the gap between data science and production environments. This position is dedicated to streamlining the deployment lifecycle of machine learning models, ensuring they are robust, scalable, and efficient. The ideal candidate will leverage their expertise in automation and performance optimization to drive the successful integration of AI solutions into our …",
-   "apply_url": "https://www.adzuna.in/details/5931146797?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "mlops engineer"
   }
  ]
 }
