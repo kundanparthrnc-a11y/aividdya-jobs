@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-02T22:31:21+00:00",
- "count": 83,
+ "updated_at": "2026-12-04T01:51:39+00:00",
+ "count": 84,
  "jobs": [
+  {
+   "id": "az_5987983604",
+   "title": "Generative AI Engineer",
+   "company": "Career Guidance Technologies",
+   "location": "Chennai, Tamil Nadu, India",
+   "type": "",
+   "posted": "2026-12-03",
+   "description": "Job Description – Senior Generative AI Engineer (Agentic AI Developer) Company: Career Guidance Technologies (CGT) Hiring Type: MNC Hiring Experience Required: 6 Years Preferred Location: Chennai Hiring Priority: Immediate Salary: Best hike based on current CTC and technical expertise (up to 100% hike possible) Job Overview We are looking for an experienced Generative AI Engineer / Agentic AI Developer with strong expertise in AI Agents, Agentic AI, Large Language Models (LLMs), OpenAI GPT mode…",
+   "apply_url": "https://www.adzuna.in/details/5987983604?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "generative ai engineer"
+  },
+  {
+   "id": "az_5985737506",
+   "title": "Lead Data Analyst",
+   "company": "Morningstar",
+   "location": "Mumbai, Maharashtra, India",
+   "type": "",
+   "posted": "2026-12-02",
+   "description": "This job is with Morningstar, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Title: Lead Data Analyst, Private Equity Indexes Data Operations No. of positions: 1 Shift: General The Group: Morningstar Indexes Team leverages its expertise in equity research, manager research, asset allocation, and portfolio construction to create innovative investment solutions. It uses Morningstar`s intel…",
+   "apply_url": "https://www.adzuna.in/land/ad/5985737506?se=nBOLPoXv8RG51uW_LYUcsg&utm_medium=api&utm_source=76e676fd&v=FECEFBC91DBB274F48B40F81773A700A03C329A5",
+   "source": "Adzuna",
+   "category": "data analyst"
+  },
   {
    "id": "az_5984345045",
    "title": "ABB Talent Pool(Unpause - Returnee program) - Technology and Data Science",
@@ -133,6 +157,18 @@
    "apply_url": "https://www.adzuna.in/land/ad/5984345366?se=Gt0iGKDu8RGae8sIyluaHA&utm_medium=api&utm_source=76e676fd&v=84ABA1EF1136B1063817BEA561F890B772D204A0",
    "source": "Adzuna",
    "category": "data scientist"
+  },
+  {
+   "id": "az_5984345093",
+   "title": "Sr. Data Research Analyst II",
+   "company": "Elsevier",
+   "location": "India, India",
+   "type": "permanent",
+   "posted": "2026-12-01",
+   "description": "This job is with Elsevier, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Senior Data Research Analyst II As a Data Discovery and Enrichment Expert II, you will operate at the intersection of data, AI, and domain knowledge. You will take ownership of complex data initiatives end-to-end, contribute to shaping how the team leverages AI and data science methods, and work closely with produc…",
+   "apply_url": "https://www.adzuna.in/land/ad/5984345093?se=nBOLPoXv8RG51uW_LYUcsg&utm_medium=api&utm_source=76e676fd&v=ADFD3FAA8542141BD56F36E8DF9AE15586C8B47E",
+   "source": "Adzuna",
+   "category": "data analyst"
   },
   {
    "id": "az_5981200228",
@@ -435,6 +471,18 @@
    "category": "data engineer"
   },
   {
+   "id": "az_5967593804",
+   "title": "Lead Data Analyst",
+   "company": "S&P Global",
+   "location": "India, India",
+   "type": "contract",
+   "posted": "2026-11-16",
+   "description": "This job is with S&P Global, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. About the Role: Grade Level (for internal use): 08 Role Scope The Data Research Specialist is an individual contributor role that develops deep proficiency in a niche dataset / workflow and owns the end-to-end data lifecycle for one or more datasets -from sourcing and rule design through validation, enrichment, d…",
+   "apply_url": "https://www.adzuna.in/land/ad/5967593804?se=nBOLPoXv8RG51uW_LYUcsg&utm_medium=api&utm_source=76e676fd&v=7B276ADA4346C103A5A29CE746DA0AF0F0151A06",
+   "source": "Adzuna",
+   "category": "data analyst"
+  },
+  {
    "id": "az_5966478742",
    "title": "Python Developer",
    "company": "Blumetra",
@@ -445,18 +493,6 @@
    "apply_url": "https://www.adzuna.in/details/5966478742?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "python developer"
-  },
-  {
-   "id": "az_5964968875",
-   "title": "Sr. Data Research Analyst II",
-   "company": "Elsevier",
-   "location": "India, India",
-   "type": "permanent",
-   "posted": "2026-11-14",
-   "description": "This job is with Elsevier, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Senior Data Research Analyst II As a Data Discovery and Enrichment Expert II, you will operate at the intersection of data, AI, and domain knowledge. You will take ownership of complex data initiatives end-to-end, contribute to shaping how the team leverages AI and data science methods, and work closely with produc…",
-   "apply_url": "https://www.adzuna.in/land/ad/5964968875?se=9EBj7Pzf8RGrZoYQCBdvLw&utm_medium=api&utm_source=76e676fd&v=90464C21BA9BB5E786416C46643EE76EC6D39410",
-   "source": "Adzuna",
-   "category": "data analyst"
   },
   {
    "id": "az_5966140249",
@@ -973,30 +1009,6 @@
    "apply_url": "https://www.adzuna.in/details/5934869953?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "generative ai engineer"
-  },
-  {
-   "id": "az_5934108529",
-   "title": "MLOps Engineer",
-   "company": "Unico Connect",
-   "location": "Mumbai, Maharashtra, India",
-   "type": "",
-   "posted": "2026-10-19",
-   "description": "MLOps Engineer Junior (1-3 Years) Mumbai, India Full-time, on-site Apply for this role Overview Unico Connect is seeking an MLOps Engineer to operate the infrastructure that takes ML and LLM models from notebooks to reliable production. The role spans CI/CD for models, observability for non-deterministic systems, deployment automation, and the platform tooling that lets AI Engineers ship faster. The position is well suited to engineers who enjoy the intersection of infrastructure, ML systems, a…",
-   "apply_url": "https://www.adzuna.in/details/5934108529?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "mlops engineer"
-  },
-  {
-   "id": "az_5932564470",
-   "title": "Python Developer",
-   "company": "Training Basket",
-   "location": "Ator Nagla, Ghaziabad, India",
-   "type": "permanent",
-   "posted": "2026-10-18",
-   "description": "Develop, test, and maintain applications using Python. Write clean, reusable, and efficient code. Work with Python frameworks such as Django, Flask, or FastAPI. Develop and integrate RESTful APIs. Work with databases such as MySQL, PostgreSQL, or MongoDB. Identify, troubleshoot, and resolve bugs and technical issues. Collaborate with team members to understand project requirements. Participate in code reviews and follow software development best practices. Use Git and GitHub for version control…",
-   "apply_url": "https://www.adzuna.in/details/5932564470?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "python developer"
   }
  ]
 }
