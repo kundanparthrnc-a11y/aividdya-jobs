@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-04T01:51:39+00:00",
- "count": 84,
+ "updated_at": "2026-12-05T08:52:28+00:00",
+ "count": 86,
  "jobs": [
+  {
+   "id": "az_5990296046",
+   "title": "Data Analyst",
+   "company": "Entain India",
+   "location": "Hyderabad, Telangana, India",
+   "type": "",
+   "posted": "2026-12-05",
+   "description": "Job Description Job Description Data Analyst within Analytics Engineering & Architecture (AEA), reporting into the Senior Data Product Manager – Semantic Layer & AI Agents, to support the build, rollout and adoption of Gold Layer data products across Entain. Operating within AEA's architecture vision, this role works closely with Engineering and AEA Operations to help deliver trusted, governed data products — semantic views, the data product catalogue, and the feature store — and to support the…",
+   "apply_url": "https://www.adzuna.in/details/5990296046?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data analyst"
+  },
   {
    "id": "az_5987983604",
    "title": "Generative AI Engineer",
@@ -15,6 +27,18 @@
    "category": "generative ai engineer"
   },
   {
+   "id": "az_5988183892",
+   "title": "MLOps Engineer",
+   "company": "Training Basket",
+   "location": "Ator Nagla, Ghaziabad, India",
+   "type": "permanent",
+   "posted": "2026-12-03",
+   "description": "Design, build, and maintain end-to-end Machine Learning pipelines. Deploy and manage machine learning models in production environments. Automate model training, testing, deployment, and monitoring processes. Develop CI/CD pipelines for machine learning workflows. Collaborate with Data Scientists, ML Engineers, and DevOps teams. Monitor model performance, accuracy, and system reliability. Implement model versioning, tracking, and experiment management. Manage cloud-based ML infrastructure and d…",
+   "apply_url": "https://www.adzuna.in/details/5988183892?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "mlops engineer"
+  },
+  {
    "id": "az_5985737506",
    "title": "Lead Data Analyst",
    "company": "Morningstar",
@@ -22,7 +46,7 @@
    "type": "",
    "posted": "2026-12-02",
    "description": "This job is with Morningstar, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Title: Lead Data Analyst, Private Equity Indexes Data Operations No. of positions: 1 Shift: General The Group: Morningstar Indexes Team leverages its expertise in equity research, manager research, asset allocation, and portfolio construction to create innovative investment solutions. It uses Morningstar`s intel…",
-   "apply_url": "https://www.adzuna.in/land/ad/5985737506?se=nBOLPoXv8RG51uW_LYUcsg&utm_medium=api&utm_source=76e676fd&v=FECEFBC91DBB274F48B40F81773A700A03C329A5",
+   "apply_url": "https://www.adzuna.in/land/ad/5985737506?se=TIziMYnw8RGIcuhQ5mYYug&utm_medium=api&utm_source=76e676fd&v=FECEFBC91DBB274F48B40F81773A700A03C329A5",
    "source": "Adzuna",
    "category": "data analyst"
   },
@@ -167,6 +191,18 @@
    "posted": "2026-12-01",
    "description": "This job is with Elsevier, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Senior Data Research Analyst II As a Data Discovery and Enrichment Expert II, you will operate at the intersection of data, AI, and domain knowledge. You will take ownership of complex data initiatives end-to-end, contribute to shaping how the team leverages AI and data science methods, and work closely with produc…",
    "apply_url": "https://www.adzuna.in/land/ad/5984345093?se=nBOLPoXv8RG51uW_LYUcsg&utm_medium=api&utm_source=76e676fd&v=ADFD3FAA8542141BD56F36E8DF9AE15586C8B47E",
+   "source": "Adzuna",
+   "category": "data analyst"
+  },
+  {
+   "id": "az_5983734064",
+   "title": "Data Analyst",
+   "company": "Smiths Detection",
+   "location": "Bangalore, Karnataka, India",
+   "type": "",
+   "posted": "2026-12-01",
+   "description": "Job Description Duties: Power BI Development Develop interactive, user-friendly dashboards and reports in Power BI Build effective data models using DAX and Power Query Maintain version control and documentation of dashboards Maintain / Troubleshoot existing Power BI reports/dashboards and making necessary arrangements for data refresh as per required frequencies. SQL & Data Handling Write and optimize SQL queries for data extraction, transformation, and validation Perform data validation and q…",
+   "apply_url": "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data analyst"
   },
@@ -997,18 +1033,6 @@
    "apply_url": "https://www.adzuna.in/details/5936723818?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data analyst"
-  },
-  {
-   "id": "az_5934869953",
-   "title": "Generative AI Engineering Intern — Venxr",
-   "company": "Venxr",
-   "location": "Pune, Maharashtra, India",
-   "type": "contract",
-   "posted": "2026-10-20",
-   "description": "About Venxr Venxr is building AdsGPT, a conversational AI platform that enables brands to plan, execute, and optimise advertising campaigns through natural language. We're looking for a curious and hands-on Generative AI Engineering Intern who wants to go beyond basic prompt engineering and learn how to build real-world applications powered by Large Language Models (LLMs). If you've experimented with LangChain, LangGraph, MCP, AI agents, or memory systems and enjoy figuring out how things work …",
-   "apply_url": "https://www.adzuna.in/details/5934869953?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "generative ai engineer"
   }
  ]
 }
