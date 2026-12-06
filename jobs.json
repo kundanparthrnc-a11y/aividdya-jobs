@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-05T08:52:28+00:00",
- "count": 86,
+ "updated_at": "2026-12-06T08:38:33+00:00",
+ "count": 90,
  "jobs": [
+  {
+   "id": "az_5991628838",
+   "title": "Data Analyst",
+   "company": "Entain",
+   "location": "Telangana, India, India",
+   "type": "",
+   "posted": "2026-12-06",
+   "description": "This job is with Entain, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. There’s nothing like a career at Entain India. We’re the technology powerhouse helping Entain – a world leader in sports and gaming – create products and experiences used by millions of customers across the globe. Whether you’re an engineer, product owner or customer care professional, unlock a world of new possibili…",
+   "apply_url": "https://www.adzuna.in/land/ad/5991628838?se=glylaVDx8RGxdKMdWb8CZA&utm_medium=api&utm_source=76e676fd&v=7D11FE4B13534AC345CC6017E14EBAFCDFCA7402",
+   "source": "Adzuna",
+   "category": "data analyst"
+  },
   {
    "id": "az_5990296046",
    "title": "Data Analyst",
@@ -13,6 +25,18 @@
    "apply_url": "https://www.adzuna.in/details/5990296046?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data analyst"
+  },
+  {
+   "id": "az_5991193478",
+   "title": "Data Engineer",
+   "company": "Gilead Sciences Inc.",
+   "location": "Bangalore, Karnataka, India",
+   "type": "",
+   "posted": "2026-12-05",
+   "description": "This job is with Gilead Sciences Inc., an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At Gilead, we're creating a healthier world for all people. For more than 35 years, we've tackled diseases such as HIV, viral hepatitis, COVID-19 and cancer - working relentlessly to develop therapies that help improve lives and to ensure access to these therapies across the globe. We continue to fight …",
+   "apply_url": "https://www.adzuna.in/land/ad/5991193478?se=5O5Ka1Dx8RGsbbnCO4WJmg&utm_medium=api&utm_source=76e676fd&v=E0EF484AC1B9F9D0E4C7C1C2972C3A642850C143",
+   "source": "Adzuna",
+   "category": "data engineer"
   },
   {
    "id": "az_5987983604",
@@ -39,6 +63,30 @@
    "category": "mlops engineer"
   },
   {
+   "id": "az_5986633954",
+   "title": "Data Analyst",
+   "company": "Acme Services Private Limited",
+   "location": "Richmond Town, Bangalore, India",
+   "type": "",
+   "posted": "2026-12-03",
+   "description": "Job Description: Extract, clean, transform, and analyse large datasets using SQL and Python. Write and optimise complex SQL queries involving joins, aggregations, and data manipulation. Perform data cleansing, validation, and exploratory data analysis using Python (Pandas, NumPy). Define, track, and analyse business KPIs and performance metrics. Develop and maintain data models, including dimensional modelling. Identify data quality issues, trends, patterns, and actionable insights. Create inte…",
+   "apply_url": "https://www.adzuna.in/details/5986633954?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data analyst"
+  },
+  {
+   "id": "az_5987576439",
+   "title": "Data Engineer",
+   "company": "Weekday AI",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-12-03",
+   "description": "This role is for one of Weekday’s clients Salary range: Rs 500000 - Rs 2000000 (ie INR 5 - 20 LPA) Min Experience: 6 years Location: Remote JobType: full-time We are seeking an experienced Data Engineer with strong expertise in Apache Cassandra and large-scale data engineering to design, develop, optimize, and maintain robust data infrastructure. The ideal candidate will have 6–10 years of experience in data engineering, including at least 4 years of hands-on experience managing and operating C…",
+   "apply_url": "https://www.adzuna.in/details/5987576439?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data engineer"
+  },
+  {
    "id": "az_5985737506",
    "title": "Lead Data Analyst",
    "company": "Morningstar",
@@ -46,9 +94,33 @@
    "type": "",
    "posted": "2026-12-02",
    "description": "This job is with Morningstar, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Title: Lead Data Analyst, Private Equity Indexes Data Operations No. of positions: 1 Shift: General The Group: Morningstar Indexes Team leverages its expertise in equity research, manager research, asset allocation, and portfolio construction to create innovative investment solutions. It uses Morningstar`s intel…",
-   "apply_url": "https://www.adzuna.in/land/ad/5985737506?se=TIziMYnw8RGIcuhQ5mYYug&utm_medium=api&utm_source=76e676fd&v=FECEFBC91DBB274F48B40F81773A700A03C329A5",
+   "apply_url": "https://www.adzuna.in/land/ad/5985737506?se=glylaVDx8RGxdKMdWb8CZA&utm_medium=api&utm_source=76e676fd&v=FECEFBC91DBB274F48B40F81773A700A03C329A5",
    "source": "Adzuna",
    "category": "data analyst"
+  },
+  {
+   "id": "az_5986425500",
+   "title": "Senior Specialist, Process Data Engineering",
+   "company": "MSD",
+   "location": "Hyderabad, Telangana, India",
+   "type": "",
+   "posted": "2026-12-02",
+   "description": "This job is with MSD, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Job Description Senior Specialist, Process Data Engineering The Opportunity Based in Hyderabad, join a global healthcare biopharma company and be part of a 130- year legacy of success backed by ethical integrity, forward momentum, and an inspiring mission to achieve new milestones in global healthcare. Be part of an org…",
+   "apply_url": "https://www.adzuna.in/land/ad/5986425500?se=5O5Ka1Dx8RGsbbnCO4WJmg&utm_medium=api&utm_source=76e676fd&v=63F60754A36F0805A397AA862E526F4AD908B351",
+   "source": "Adzuna",
+   "category": "data engineer"
+  },
+  {
+   "id": "az_5985737510",
+   "title": "Manager, Engineering, Enterprise Data Platform",
+   "company": "Morningstar",
+   "location": "Mumbai, Maharashtra, India",
+   "type": "",
+   "posted": "2026-12-02",
+   "description": "This job is with Morningstar, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. As a Data Engineering Manager within the Enterprise Data Platform team at PitchBook, you will lead a team of skilled data engineers responsible for building and optimizing data pipelines, managing large-scale data models, and ensuring the quality, availability, and performance of enterprise data assets. This lea…",
+   "apply_url": "https://www.adzuna.in/land/ad/5985737510?se=5O5Ka1Dx8RGsbbnCO4WJmg&utm_medium=api&utm_source=76e676fd&v=4138DD0F81B654884D0725DFB58AB0D07B36FF37",
+   "source": "Adzuna",
+   "category": "data engineer"
   },
   {
    "id": "az_5984345045",
@@ -301,18 +373,6 @@
    "apply_url": "https://www.adzuna.in/land/ad/5976873825?se=csk-16nt8RGtEdVuvcHfTA&utm_medium=api&utm_source=76e676fd&v=B95549BA07B977664FA80FD76E49F0478206244E",
    "source": "Adzuna",
    "category": "data scientist"
-  },
-  {
-   "id": "az_5976364644",
-   "title": "Data Analyst",
-   "company": "Acme Services Private Limited",
-   "location": "India, India",
-   "type": "",
-   "posted": "2026-11-24",
-   "description": "Job Description: Data Pipeline Optimization: Hands-on experience building, maintaining, and optimizing robust end-to-end pipelines for data transformation Query Optimization: Strong proficiency in writing and optimizing complex SQL queries for performance tuning across large datasets; experience with query execution plans, indexing strategies, and partitioning. Big Data Technologies: Experience working with distributed data processing frameworks such as Apache Spark, Hadoop, or EMR; comfortable…",
-   "apply_url": "https://www.adzuna.in/details/5976364644?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data analyst"
   },
   {
    "id": "az_5976364649",
@@ -1021,18 +1081,6 @@
    "apply_url": "https://www.adzuna.in/details/5937772796?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "machine learning engineer"
-  },
-  {
-   "id": "az_5936723818",
-   "title": "Data Analyst",
-   "company": "Khan Academy India",
-   "location": "Nauroji Nagar, South West Delhi, India",
-   "type": "contract",
-   "posted": "2026-10-21",
-   "description": "This is a remote position. ABOUT KHAN ACADEMY Khan Academy is a fast-paced, nonprofit startup on a mission to provide a free, world-class education for anyone, anywhere. We already reach millions of students every month and are growing rapidly. We’re building a library of world-class instructional and practice resources that empowers learners. Whether they’re studying matrices, mitosis, or multivariable calculus, we want to offer students the resources to realize that they can learn anything. A…",
-   "apply_url": "https://www.adzuna.in/details/5936723818?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data analyst"
   }
  ]
 }
