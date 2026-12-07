@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T08:38:33+00:00",
- "count": 90,
+ "updated_at": "2026-12-07T09:36:09+00:00",
+ "count": 91,
  "jobs": [
   {
    "id": "az_5991628838",
@@ -13,6 +13,18 @@
    "apply_url": "https://www.adzuna.in/land/ad/5991628838?se=glylaVDx8RGxdKMdWb8CZA&utm_medium=api&utm_source=76e676fd&v=7D11FE4B13534AC345CC6017E14EBAFCDFCA7402",
    "source": "Adzuna",
    "category": "data analyst"
+  },
+  {
+   "id": "az_5992086146",
+   "title": "Machine Learning Engineer",
+   "company": "CAI",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-12-06",
+   "description": "Machine Learning Engineer Req number: R9071 Employment type: Full time Worksite flexibility: Remote Who we are CAI is a global services firm with over 9,000 associates worldwide and a yearly revenue of $1.3 billion. We have over 40 years of excellence in uniting talent and technology to power the possible for our clients, colleagues, and communities. As a privately held company, we have the freedom and focus to do what is right-whatever it takes. Our tailor-made solutions create lasting results…",
+   "apply_url": "https://www.adzuna.in/details/5992086146?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "machine learning engineer"
   },
   {
    "id": "az_5990296046",
@@ -351,6 +363,18 @@
    "category": "data engineer"
   },
   {
+   "id": "az_5978681925",
+   "title": "DATA ENGINEER",
+   "company": "Vrinda International",
+   "location": "India, India",
+   "type": "contract",
+   "posted": "2026-11-25",
+   "description": "Summary We are seeking a highly skilled Data Engineer to join our IT Services team, where you will play a pivotal role in designing, building, and maintaining robust data infrastructure. This position is critical for enabling scalable data solutions that drive business intelligence and innovation. The ideal candidate will possess deep expertise in cloud-native data architectures, specifically within the Google Cloud Platform ecosystem, ensuring seamless integration of streaming and batch proces…",
+   "apply_url": "https://www.adzuna.in/details/5978681925?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data engineer"
+  },
+  {
    "id": "az_5976873818",
    "title": "Lead, Data Engineering",
    "company": "S&P Global",
@@ -615,6 +639,30 @@
    "category": "data engineer"
   },
   {
+   "id": "az_5963127076",
+   "title": "Data Engineer",
+   "company": "Nemetschek India",
+   "location": "Hyderabad, Telangana, India",
+   "type": "",
+   "posted": "2026-11-12",
+   "description": "Job Description Key Responsibilities Design and maintain ELT pipelines using Dataform, SQLX, and BigQuery. Implement Bronze, Silver, and Gold data layers and dimensional data models. Develop incremental models, reusable JavaScript functions, assertions, and workflow configurations in Dataform. Optimize BigQuery SQL, partitioning, clustering, query performance, and compute and storage costs. Build and maintain CDC pipelines using Datastream, including handling updates, deletes, and schema evolut…",
+   "apply_url": "https://www.adzuna.in/details/5963127076?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data engineer"
+  },
+  {
+   "id": "az_5962753354",
+   "title": "Data Engineer",
+   "company": "Articore Group",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-11-12",
+   "description": "Articore is a global ecommerce / marketplace company that owns Redbubble and TeePublic — platforms that enable independent artists and creators worldwide to sell their designs on products like apparel, accessories, and home décor. It’s a strong opportunity to work on high-scale engineering problems, global product ecosystems, and creator-focused commerce platforms with an international team.They are now expanding engineering capabilities in Gurugram India, making it an exciting opportunity to w…",
+   "apply_url": "https://www.adzuna.in/details/5962753354?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data engineer"
+  },
+  {
    "id": "az_5960996978",
    "title": "Generative AI Engineer",
    "company": "Luxoft India Llp",
@@ -793,18 +841,6 @@
    "apply_url": "https://www.adzuna.in/details/5947460424?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "python developer"
-  },
-  {
-   "id": "az_5947202749",
-   "title": "Data Engineer",
-   "company": "Vrinda International",
-   "location": "India, India",
-   "type": "contract",
-   "posted": "2026-10-30",
-   "description": "Data Engineer Summary We are seeking an experienced Data Engineer to architect, build, and maintain scalable data infrastructure within the IT Services sector. In this pivotal role, you will drive the design of robust data warehousing solutions and ensure seamless data modeling to support critical business analytics. Your expertise will be essential in managing cloud-native data pipelines, overseeing high-quality data migration strategies, and optimizing large-scale processing workflows. This p…",
-   "apply_url": "https://www.adzuna.in/details/5947202749?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data engineer"
   },
   {
    "id": "az_5947121403",
@@ -1057,30 +1093,6 @@
    "apply_url": "https://www.adzuna.in/details/5939556539?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data analyst"
-  },
-  {
-   "id": "az_5938010600",
-   "title": "Reporting and Data Analyst",
-   "company": "WTW",
-   "location": "Kolkata, West Bengal, India",
-   "type": "",
-   "posted": "2026-10-22",
-   "description": "This job is with WTW, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Description About WTW Willis Towers Watson (NASDAQ: WLTW) is a leading global advisory, broking and solutions company that helps clients around the world turn risk into a path for growth. With roots dating to 1828, Willis Towers Watson has 45,000 employees serving more than 140 countries and markets. We design and deliv…",
-   "apply_url": "https://www.adzuna.in/land/ad/5938010600?se=ivTD9oHO8RGiY7N8xe78DA&utm_medium=api&utm_source=76e676fd&v=51AD62DCFB09DABA0D3383676359A26871758597",
-   "source": "Adzuna",
-   "category": "data analyst"
-  },
-  {
-   "id": "az_5937772796",
-   "title": "Machine Learning Engineer",
-   "company": "Kaliper Technologies Pvt Ltd",
-   "location": "Uttar Pradesh, India, India",
-   "type": "",
-   "posted": "2026-10-22",
-   "description": "Senior Machine Learning Engineer (MSc. / PhD) Location: Global — fully remote Employment: Independent contractor Work commitment: Approximately 15 hours per week Compensation: $60–$120 per hour, output-based About the Opportunity Contribute to an AI research and technology initiative advancing next-generation AI models and agents. Work includes developing technical evaluations, improving model performance, and building reliable training and inference workflows. Role Overview Develop, implement,…",
-   "apply_url": "https://www.adzuna.in/details/5937772796?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "machine learning engineer"
   }
  ]
 }
