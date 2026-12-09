@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-08T11:43:55+00:00",
- "count": 92,
+ "updated_at": "2026-12-09T12:27:41+00:00",
+ "count": 90,
  "jobs": [
+  {
+   "id": "az_5994907359",
+   "title": "Python Developer",
+   "company": "Acme Services Private Limited",
+   "location": "Yerwada, Pune, India",
+   "type": "",
+   "posted": "2026-12-09",
+   "description": "Job Description: API & Product Enablement Build configuration and read APIs required by UI experiences Rate Card, Bespoke, Usage, Rating, Summary, Audit Trail and Jobs Support UI/API enablement for evolving FB capabilities FB Product & Feature Engineering Deliver FB parity changes including e.g. Rate Card V3, Build common libraries and simplify independent components from the larger billing engine Port existing code - e.g. Account Locking library Data & Migration Own data loading and reconcilia…",
+   "apply_url": "https://www.adzuna.in/details/5994907359?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "python developer"
+  },
   {
    "id": "az_5993898781",
    "title": "Senior Associate, Central Monitor, Data Surveillance, Clinical Data Sciences",
@@ -11,6 +23,30 @@
    "posted": "2026-12-08",
    "description": "This job is with Pfizer, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. The Senior Associate, Central Monitor is responsible for ensuring the completeness, quality and integrity of the subject data in the clinical trial database under Risk Based Monitoring (RBM) mode. The areas of activity include but are not limited to: developing Risk-Based Monitoring system for applicable studies, ens…",
    "apply_url": "https://www.adzuna.in/land/ad/5993898781?se=PlfnpPzy8RGAAYwZlutOrQ&utm_medium=api&utm_source=76e676fd&v=575ED2692BE45B3C4FE49802B0F295510B1E0BCA",
+   "source": "Adzuna",
+   "category": "data scientist"
+  },
+  {
+   "id": "az_5994391800",
+   "title": "Machine Learning Engineer",
+   "company": "Weekday AI",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-12-08",
+   "description": "This role is for one of Weekday’s clients Salary range: Rs 2000000 - Rs 2500000 (ie INR 20 - 25 LPA) Min Experience: 3 years Location: Remote (India) JobType: full-time We are seeking a Machine Learning Engineer with 3 years of experience to design and deploy scalable ML solutions for document intelligence, NLP, and computer vision. This remote, full-time position focuses on converting experimental models into production-ready systems that automate workflows and extract insights from unstructur…",
+   "apply_url": "https://www.adzuna.in/details/5994391800?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "machine learning engineer"
+  },
+  {
+   "id": "az_5994801567",
+   "title": "Sr. Data Scientist, Data Science",
+   "company": "Cardinal Health",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-12-08",
+   "description": "Senior Data/Machine Learning Scientist Headquartered in Dublin, Ohio, Cardinal Health, Inc. (NYSE: CAH) is a global, integrated healthcare services and products company connecting patients, providers, payers, pharmacists and manufacturers for integrated care coordination and better patient management. Backed by nearly 100 years of experience, with more than 50,000 employees in nearly 60 countries, Cardinal Health ranks among the top 20 on the Fortune 500. Department Overview AI & Data Science t…",
+   "apply_url": "https://www.adzuna.in/details/5994801567?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data scientist"
   },
@@ -73,6 +109,18 @@
    "apply_url": "https://www.adzuna.in/land/ad/5991193478?se=5O5Ka1Dx8RGsbbnCO4WJmg&utm_medium=api&utm_source=76e676fd&v=E0EF484AC1B9F9D0E4C7C1C2972C3A642850C143",
    "source": "Adzuna",
    "category": "data engineer"
+  },
+  {
+   "id": "az_5988436833",
+   "title": "Python Developer",
+   "company": "Trigent Software Private Limited",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-12-04",
+   "description": "Core Requirements: Proficient in core Python, fundamentals, and OOP. Technical Skills: Good programming skills, familiarity with optimization basics, ability to read and improve code, and refactoring techniques. Databases: Solid SQL skills; PostgreSQL experience preferred; able to write complex queries and understand indexing basics. APIs & Frameworks: Experience building or consuming REST APIs; working knowledge of Flask. Cloud: Experience with at least one cloud (AWS or Azure). - AWS familiar…",
+   "apply_url": "https://www.adzuna.in/details/5988436833?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "python developer"
   },
   {
    "id": "az_5987983604",
@@ -363,18 +411,6 @@
    "category": "data scientist"
   },
   {
-   "id": "az_5978746426",
-   "title": "Python Developer",
-   "company": "Trigent Software Private Limited",
-   "location": "Richmond Town, Bangalore, India",
-   "type": "",
-   "posted": "2026-11-26",
-   "description": "Design, develop, and maintain backend applications using Python and FastAPI. Build and integrate RESTful APIs and microservices. Implement API authentication, authorization, request validation, and error handling. Develop database integrations and optimize queries. Work with asynchronous programming and API performance optimization. Integrate third-party APIs and external services. Write reusable, maintainable, and scalable code. Perform unit testing, debugging, and troubleshooting. Collaborate…",
-   "apply_url": "https://www.adzuna.in/details/5978746426?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "python developer"
-  },
-  {
    "id": "az_5978989917",
    "title": "Data Engineer",
    "company": "Kavi Software Technologies Private Limited",
@@ -529,18 +565,6 @@
    "apply_url": "https://www.adzuna.in/details/5973149231?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data analyst"
-  },
-  {
-   "id": "az_5972669963",
-   "title": "Machine Learning Engineer",
-   "company": "Weekday AI",
-   "location": "India, India",
-   "type": "",
-   "posted": "2026-11-20",
-   "description": "This role is for one of Weekday’s clients Salary range: Rs 2000000 - Rs 2500000 (ie INR 20 - 25 LPA) Min Experience: 3 years Location: Delhi, India JobType: full-time We are seeking a Machine Learning Engineer with 3 years of experience to design, deploy, and scale advanced NLP and Computer Vision models. If you excel at turning unstructured document data into production-ready AI solutions, we want to hear from you. Requirements ' • Design, develop, and deploy ML models for document intellige…",
-   "apply_url": "https://www.adzuna.in/details/5972669963?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "machine learning engineer"
   },
   {
    "id": "az_5973146831",
@@ -1057,54 +1081,6 @@
    "apply_url": "https://www.adzuna.in/details/5940851886?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data analyst"
-  },
-  {
-   "id": "az_5939602452",
-   "title": "Machine learning engineer",
-   "company": "Trigent Software Private Limited",
-   "location": "Richmond Town, Bangalore, India",
-   "type": "",
-   "posted": "2026-10-24",
-   "description": "About Wipro - is a leading AI-powered technology services and consulting company focused on building innovative solutions that address clients' most complex digital transformation needs. Leveraging our consulting-led approach and the Wipro Intelligence unified suite of AI-powered platforms, solutions and transformative offerings, we help clients realize their boldest ambitions to build intelligent and sustainable businesses. The Wipro Innovation Network part of the Wipro Intelligence suite unde…",
-   "apply_url": "https://www.adzuna.in/details/5939602452?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "machine learning engineer"
-  },
-  {
-   "id": "az_5939602303",
-   "title": "Machine Learning Engineer",
-   "company": "TalentOla",
-   "location": "India, India",
-   "type": "",
-   "posted": "2026-10-24",
-   "description": "a { text-decoration: none; color: 464feb; } tr th, tr td { border: 1px solid e6e6e6; } tr th { background-color: f5f5f5; } We are seeking an experienced AI/ML Engineer with strong expertise in Generative AI, Agentic AI, Large Language Models (LLMs), RAG, LangChain, and LangGraph . The ideal candidate should have hands-on experience building and deploying production-grade AI applications, machine learning models, and intelligent automation solutions using modern AI frameworks and cloud platforms…",
-   "apply_url": "https://www.adzuna.in/details/5939602303?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "machine learning engineer"
-  },
-  {
-   "id": "az_5939914825",
-   "title": "Python Developer",
-   "company": "viraaj hr solutions",
-   "location": "Bangalore, Karnataka, India",
-   "type": "permanent",
-   "posted": "2026-10-24",
-   "description": "About the Opportunity A dynamic and fast-paced tech solutions provider operating across enterprise software, SaaS platforms, and digital transformation projects, we build scalable Python-driven applications for clients in fintech, healthtech, and logistics. Our developers work in agile squads to deliver clean, testable, and high-performance code that powers mission-critical products for global markets. Role & Responsibilities Design, develop, and maintain Python-based backend services, APIs, an…",
-   "apply_url": "https://www.adzuna.in/details/5939914825?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "python developer"
-  },
-  {
-   "id": "az_5940146671",
-   "title": "Data Science & AI Specialist - Industrial Analytics",
-   "company": "ABB",
-   "location": "Bangalore, Karnataka, India",
-   "type": "",
-   "posted": "2026-10-24",
-   "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the world. This Position reports to: Digital Solution Engineering Manager What we believe in ABB's Process …",
-   "apply_url": "https://www.adzuna.in/land/ad/5940146671?se=hDb0fvLX8RGtDZBIyhV77A&utm_medium=api&utm_source=76e676fd&v=A9F5E4813C969BED821DB9F640F84A644E503DB4",
-   "source": "Adzuna",
-   "category": "data scientist"
   }
  ]
 }
