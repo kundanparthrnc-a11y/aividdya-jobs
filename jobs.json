@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-10T15:09:54+00:00",
- "count": 89,
+ "updated_at": "2026-12-11T16:11:23+00:00",
+ "count": 92,
  "jobs": [
+  {
+   "id": "az_5998961193",
+   "title": "Python Developer",
+   "company": "viraaj hr solutions",
+   "location": "Bangalore, Karnataka, India",
+   "type": "permanent",
+   "posted": "2026-12-11",
+   "description": "About the Opportunity A fast-growing technology services firm headquartered in India, we partner with enterprises to build scalable, secure, and intelligent software solutions powered by Python. Our team ships mission-critical applications—from automation engines to data pipelines and web services—that drive digital transformation across BFSI, healthcare, and logistics sectors. Role & Responsibilities Design, develop, and maintain high-performance Python applications for backend systems and API…",
+   "apply_url": "https://www.adzuna.in/details/5998961193?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "python developer"
+  },
   {
    "id": "az_5996027028",
    "title": "Python Developer",
@@ -11,6 +23,18 @@
    "posted": "2026-12-09",
    "description": "WE'RE HIRING | PYTHON DEVELOPER Looking for an exciting remote opportunity? We're looking for a skilled Python Developer to join our team! Position: Python Developer Employment Type: Full-Time Work Mode: 100% Remote ‍ Experience: 1.5 – 2.5 Years Salary: ₹15,000 – ₹25,000 per month (based on experience and interview performance) ⚡ Joining: Immediate Joiners Only Key Requirements: 1.5–2.5 years of hands-on experience in Python development Must have a personal laptop and a stable, high-speed …",
    "apply_url": "https://www.adzuna.in/details/5996027028?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "python developer"
+  },
+  {
+   "id": "az_5994907359",
+   "title": "Python Developer",
+   "company": "Acme Services Private Limited",
+   "location": "Yerwada, Pune, India",
+   "type": "",
+   "posted": "2026-12-09",
+   "description": "Job Description: API & Product Enablement Build configuration and read APIs required by UI experiences Rate Card, Bespoke, Usage, Rating, Summary, Audit Trail and Jobs Support UI/API enablement for evolving FB capabilities FB Product & Feature Engineering Deliver FB parity changes including e.g. Rate Card V3, Build common libraries and simplify independent components from the larger billing engine Port existing code - e.g. Account Locking library Data & Migration Own data loading and reconcilia…",
+   "apply_url": "https://www.adzuna.in/details/5994907359?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "python developer"
   },
@@ -49,6 +73,18 @@
    "apply_url": "https://www.adzuna.in/details/5994801567?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data scientist"
+  },
+  {
+   "id": "az_5993596883",
+   "title": "Data Analyst",
+   "company": "Arminus",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-12-08",
+   "description": "KPI dashboards and analytics for Government programmes; market or investor intelligence; CRM-based pipeline tracking.",
+   "apply_url": "https://www.adzuna.in/details/5993596883?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data analyst"
   },
   {
    "id": "az_5993470961",
@@ -111,18 +147,6 @@
    "category": "data engineer"
   },
   {
-   "id": "az_5988436788",
-   "title": "Python Developer",
-   "company": "Acme Services Private Limited",
-   "location": "Bazargate, Mumbai, India",
-   "type": "",
-   "posted": "2026-12-04",
-   "description": "Job Description: Develop and maintain backend applications using Python. Build scalable web applications using Django and Flask. Design, develop, and integrate RESTful APIs. Work with databases, API integrations, and backend services. Write clean, reusable, and optimized code. Troubleshoot, debug, and improve application performance. Collaborate with frontend developers and cross-functional teams.",
-   "apply_url": "https://www.adzuna.in/details/5988436788?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "python developer"
-  },
-  {
    "id": "az_5988436833",
    "title": "Python Developer",
    "company": "Trigent Software Private Limited",
@@ -181,6 +205,18 @@
    "apply_url": "https://www.adzuna.in/details/5987576439?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data engineer"
+  },
+  {
+   "id": "az_5986637553",
+   "title": "DATA ANALYST",
+   "company": "Training Basket",
+   "location": "Palla, North West Delhi, India",
+   "type": "permanent",
+   "posted": "2026-12-03",
+   "description": "Strong proficiency in MS Excel (Formulas, Pivot Tables, VLOOKUP/XLOOKUP). Knowledge of Macros will be an added advantage. Experience in dashboard creation and data visualization. Familiarity with AI tools for data analysis. Good communication and cross-department coordination skills. Strong analytical and problem-solving abilities. Excellent attention to detail and accuracy. Disclaimer: This job opportunity has been sourced by Job Basket, a vertical of Training Basket, through publicly availabl…",
+   "apply_url": "https://www.adzuna.in/details/5986637553?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data analyst"
   },
   {
    "id": "az_5985737506",
