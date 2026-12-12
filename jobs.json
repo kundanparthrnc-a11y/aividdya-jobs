@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T16:11:23+00:00",
- "count": 92,
+ "updated_at": "2026-12-12T15:27:27+00:00",
+ "count": 89,
  "jobs": [
   {
    "id": "az_5998961193",
@@ -1069,42 +1069,6 @@
    "apply_url": "https://www.adzuna.in/land/ad/5944379004?se=PjP5fSnX8RGbLoEdDZpMAw&utm_medium=api&utm_source=76e676fd&v=9CF235FE161E0E168153141D2DF7BA0147BF0D92",
    "source": "Adzuna",
    "category": "data engineer"
-  },
-  {
-   "id": "az_5942785601",
-   "title": "Python Developer",
-   "company": "VE3",
-   "location": "Yerwada, Pune, India",
-   "type": "permanent",
-   "posted": "2026-10-27",
-   "description": "Job Title : Python Developer Location : Pune, Maharashtra, India Position Type : Full-time Experience Level : 5 years Role Overview: We are seeking a motivated Senior Python Developer to join our dynamic team. The ideal candidate will have 5-8 years of experience in developing scalable applications and be proficient in Python. You will work on creating, enhancing, and maintaining innovative software solutions while collaborating with cross-functional teams to deliver exceptional results. Guidin…",
-   "apply_url": "https://www.adzuna.in/details/5942785601?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "python developer"
-  },
-  {
-   "id": "az_5943481253",
-   "title": "Sr. Specialist, Data Engineering",
-   "company": "MSD",
-   "location": "Hyderabad, Telangana, India",
-   "type": "",
-   "posted": "2026-10-27",
-   "description": "This job is with MSD, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Job Description The Opportunity Based in Hyderabad, join a global healthcare biopharma company and be part of a 130- year legacy of success backed by ethical integrity, forward momentum, and an inspiring mission to achieve new milestones in global healthcare. Be part of an organisation driven by digital technology and d…",
-   "apply_url": "https://www.adzuna.in/land/ad/5943481253?se=lkeD0Mfg8RGNl561rfNY_A&utm_medium=api&utm_source=76e676fd&v=0E7A5F510CAE639EDD133A2A2C55B18D6892E621",
-   "source": "Adzuna",
-   "category": "data engineer"
-  },
-  {
-   "id": "az_5943481248",
-   "title": "Senior Associate, Data Manager, Clinical Data Sciences",
-   "company": "Pfizer",
-   "location": "Mumbai, Maharashtra, India",
-   "type": "",
-   "posted": "2026-10-27",
-   "description": "This job is with Pfizer, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Use Your Power for Purpose Our mission is straightforward: support healthcare decisions that ensure the safe and effective use of medications. Whether you are developing the framework to ensure our evidence is scientifically robust, providing unbiased and medically essential expertise, or exploring ways to bridge dat…",
-   "apply_url": "https://www.adzuna.in/land/ad/5943481248?se=hDb0fvLX8RGtDZBIyhV77A&utm_medium=api&utm_source=76e676fd&v=F7542908429CC2774546AB2A5DF575F393F38379",
-   "source": "Adzuna",
-   "category": "data scientist"
   }
  ]
 }
