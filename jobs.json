@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-12T15:27:27+00:00",
- "count": 89,
+ "updated_at": "2026-12-13T14:15:22+00:00",
+ "count": 91,
  "jobs": [
+  {
+   "id": "az_6002066094",
+   "title": "Data Analyst",
+   "company": "Optiminastic Infomedia Pvt Ltd",
+   "location": "Mumbai, Maharashtra, India",
+   "type": "permanent",
+   "posted": "2026-12-13",
+   "description": "About the Opportunity We are looking for a Data Analyst who can collect, organise, analyse and interpret data to generate meaningful business insights. The ideal candidate should have strong analytical thinking, proficiency in Excel/Google Sheets, working knowledge of SQL and data visualisation tools, and the ability to translate complex datasets into actionable recommendations. Role & Responsibilities Collect, clean, validate and organise data from multiple sources. Analyse datasets to identif…",
+   "apply_url": "https://www.adzuna.in/details/6002066094?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data analyst"
+  },
   {
    "id": "az_5998961193",
    "title": "Python Developer",
@@ -13,6 +25,18 @@
    "apply_url": "https://www.adzuna.in/details/5998961193?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "python developer"
+  },
+  {
+   "id": "az_5996474925",
+   "title": "Data Engineer",
+   "company": "Evnek Technologies Pvt Ltd",
+   "location": "Immedihalli, Bangalore, India",
+   "type": "contract",
+   "posted": "2026-12-10",
+   "description": "Job Title: Data Engineer Experience: 4–12 Years Location: Bengaluru Notice Period: Immediate joiner Job Summary We are seeking an experienced Data Engineer to design, develop, and maintain scalable, cloud-based data platforms for enterprise applications. The ideal candidate will have extensive experience with Snowflake, Databricks, dbt, Apache Spark, and Python , along with expertise in building modern Lakehouse architectures, optimizing data pipelines, and delivering high-quality data solution…",
+   "apply_url": "https://www.adzuna.in/details/5996474925?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data engineer"
   },
   {
    "id": "az_5996027028",
@@ -37,6 +61,42 @@
    "apply_url": "https://www.adzuna.in/details/5994907359?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "python developer"
+  },
+  {
+   "id": "az_5995792767",
+   "title": "Data Engineer",
+   "company": "PrimeTalentBridge",
+   "location": "Hyderabad, Telangana, India",
+   "type": "",
+   "posted": "2026-12-09",
+   "description": "Data Engineer – Databricks Ingestion Location: Hyderabad, Telangana, India Experience: 5 years Role Overview PrimeTalentBridge is recruiting an experienced Data Engineer – Databricks Ingestion on behalf of its client in Hyderabad, India. The successful candidate will be responsible for building ingestion pipelines into Databricks, implementing Medallion architecture and developing standardised data models to ensure high-quality, business-ready datasets. Key Responsibilities Build ETL / ELT pipe…",
+   "apply_url": "https://www.adzuna.in/details/5995792767?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data engineer"
+  },
+  {
+   "id": "az_5995000898",
+   "title": "Data Engineer",
+   "company": "Matrix Global",
+   "location": "Hyderabad, Telangana, India",
+   "type": "",
+   "posted": "2026-12-09",
+   "description": "Position Overview We are seeking an experienced Data Engineer with strong expertise in Scala, PySpark, Apache Spark, and AWS to join our technology team supporting data engineering initiatives within the banking and financial services industry. The ideal candidate will have hands-on experience designing, developing, and optimizing large-scale data processing solutions, building scalable data pipelines, and working with complex financial datasets. Strong programming skills, distributed data proc…",
+   "apply_url": "https://www.adzuna.in/details/5995000898?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data engineer"
+  },
+  {
+   "id": "az_5994924110",
+   "title": "Data Engineer",
+   "company": "Increasingly",
+   "location": "Chennai, Tamil Nadu, India",
+   "type": "",
+   "posted": "2026-12-09",
+   "description": "Job Description Build Snowflake schemas, tables, views and reusable data-product structures; implement SQL transformations, business rules and source-to-target mappings. Develop and maintain ETL/ELT data flows, historical loads and incremental processing. Integrate data from available source datasets and collaborate with cloud/ingestion engineers where required. Implement data-quality checks, matching and reconciliation, automated validation and testing. Verify completeness, consistency, accura…",
+   "apply_url": "https://www.adzuna.in/details/5994924110?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data engineer"
   },
   {
    "id": "az_5993898781",
@@ -1033,42 +1093,6 @@
    "apply_url": "https://www.adzuna.in/land/ad/5944893582?se=dG2MfynX8RGbLoEdDZpMAw&utm_medium=api&utm_source=76e676fd&v=DB4B3FD093FA6E709BF1B36D438E555528FB40DF",
    "source": "Adzuna",
    "category": "data scientist"
-  },
-  {
-   "id": "az_5944689225",
-   "title": "Python Developer",
-   "company": "QuoreTex Technologies Pvt. Lmt.",
-   "location": "India, India",
-   "type": "",
-   "posted": "2026-10-28",
-   "description": "We are looking for a motivated Python Developer to join our development team. The ideal candidate should have a strong understanding of Python programming, backend development, REST APIs, and databases. The candidate will be responsible for developing, testing, debugging, and maintaining scalable backend applications. Requirements Strong knowledge of Python fundamentals, including data types, functions, loops, exception handling, and comprehensions. Understanding of OOP concepts and basic data …",
-   "apply_url": "https://www.adzuna.in/details/5944689225?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "python developer"
-  },
-  {
-   "id": "az_5944424061",
-   "title": "MLOps Engineer",
-   "company": "Roninfotech Services",
-   "location": "Maharashtra, India, India",
-   "type": "",
-   "posted": "2026-10-28",
-   "description": "Roninfotech Services is seeking an experienced MLOps Engineer for a high-impact, client-facing role. You will deploy, monitor, and maintain machine learning models at scale, collaborating closely with data science and engineering teams. Key Responsibilities Deploy machine learning models, including customer churn and predictive models, in high-scale production environments. Design, build, and maintain CI/CD pipelines tailored to machine learning workflows. Implement data and concept drift detec…",
-   "apply_url": "https://www.adzuna.in/details/5944424061?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "mlops engineer"
-  },
-  {
-   "id": "az_5944379004",
-   "title": "Specialist, Cloud Data Engineering",
-   "company": "MSD",
-   "location": "Hyderabad, Telangana, India",
-   "type": "",
-   "posted": "2026-10-28",
-   "description": "This job is with MSD, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Job Description Specialist, Cloud Data Engineering The Opportunity Based in Hyderabad, join a global healthcare biopharma company and be part of a 130- year legacy of success backed by ethical integrity, forward momentum, and an inspiring mission to achieve new milestones in global healthcare. Be part of an organisation…",
-   "apply_url": "https://www.adzuna.in/land/ad/5944379004?se=PjP5fSnX8RGbLoEdDZpMAw&utm_medium=api&utm_source=76e676fd&v=9CF235FE161E0E168153141D2DF7BA0147BF0D92",
-   "source": "Adzuna",
-   "category": "data engineer"
   }
  ]
 }
