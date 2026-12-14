@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-13T14:15:22+00:00",
- "count": 91,
+ "updated_at": "2026-12-14T15:23:29+00:00",
+ "count": 89,
  "jobs": [
+  {
+   "id": "az_6003041425",
+   "title": "Machine Learning Engineer",
+   "company": "Bosch Group",
+   "location": "Bangalore, Karnataka, India",
+   "type": "",
+   "posted": "2026-12-14",
+   "description": "Job Description Job Description: Machine Learning Engineer – Video Analytics & Cloud ML PipelinesExperience: 3–4 YearsJob Type: Full-TimeDomain: AI/ML, Computer Vision, Automotive Safety, Video AnalyticsJob OverviewWe are looking for a skilled Machine Learning Engineer with 3–4 years of experience in computer vision, video analytics, and cloud-based machine learning pipelines. The candidate will be responsible for developing, training, evaluating, optimizing, and deploying ML models for video-b…",
+   "apply_url": "https://www.adzuna.in/details/6003041425?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "machine learning engineer"
+  },
   {
    "id": "az_6002066094",
    "title": "Data Analyst",
@@ -1055,42 +1067,6 @@
    "posted": "2026-10-30",
    "description": "This job is with Accenture, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Entity: - Accenture Strategy & Consulting Team: - Global Network - Data & AI Practice: - Resources Title: - Data Science Associate Director Job Location: Bangalore/Gurgaon/Mumbai About S&C - Global Network : - Accenture Global Network - Data & AI practice help our clients grow their business in entirely new ways. …",
    "apply_url": "https://www.adzuna.in/land/ad/5946279758?se=yn8lB6rc8RGUu4-u5QYtzw&utm_medium=api&utm_source=76e676fd&v=6241B7C09C0EB3D82D9C1134DEB52000FEC91F9F",
-   "source": "Adzuna",
-   "category": "data scientist"
-  },
-  {
-   "id": "az_5945946124",
-   "title": "Sr Manager, Data Analyst (Contract)",
-   "company": "Standard Chartered Bank",
-   "location": "Bangalore, Karnataka, India",
-   "type": "contract",
-   "posted": "2026-10-29",
-   "description": "This job is with Standard Chartered Bank, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Job Summary The role is responsible for strengthening the data, automation and control framework supporting CIB Credit Risk reporting, with a focus on Financial Sponsors and Private Credit. The role holder will work closely with reporting, data, technology and change teams to improve data sourcing, d…",
-   "apply_url": "https://www.adzuna.in/land/ad/5945946124?se=0puloRfb8RGJ_5m-0JeM1g&utm_medium=api&utm_source=76e676fd&v=648AA23E1DDD31A17B702E46C9934FD306EA9522",
-   "source": "Adzuna",
-   "category": "data analyst"
-  },
-  {
-   "id": "az_5945946127",
-   "title": "Senior Specialist, Data Engineering",
-   "company": "MSD",
-   "location": "Hyderabad, Telangana, India",
-   "type": "",
-   "posted": "2026-10-29",
-   "description": "This job is with MSD, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Job Description The Opportunity Based in Hyderabad, join a global healthcare biopharma company and be part of a 130- year legacy of success backed by ethical integrity, forward momentum, and an inspiring mission to achieve new milestones in global healthcare. Be part of an organisation driven by digital technology and d…",
-   "apply_url": "https://www.adzuna.in/land/ad/5945946127?se=PjP5fSnX8RGbLoEdDZpMAw&utm_medium=api&utm_source=76e676fd&v=FB7BE5A2BD4B9F1463EEE5D83CC3631A5EBEB5C6",
-   "source": "Adzuna",
-   "category": "data engineer"
-  },
-  {
-   "id": "az_5944893582",
-   "title": "DATA SCIENTIST",
-   "company": "TE Connectivity",
-   "location": "Bangalore, Karnataka, India",
-   "type": "",
-   "posted": "2026-10-29",
-   "description": "This job is with TE Connectivity, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Overview We are looking for a Data Scientist who can solve business problems using Machine Learning, Statistical Modeling, and Generative AI. The rol…",
-   "apply_url": "https://www.adzuna.in/land/ad/5944893582?se=dG2MfynX8RGbLoEdDZpMAw&utm_medium=api&utm_source=76e676fd&v=DB4B3FD093FA6E709BF1B36D438E555528FB40DF",
    "source": "Adzuna",
    "category": "data scientist"
   }
