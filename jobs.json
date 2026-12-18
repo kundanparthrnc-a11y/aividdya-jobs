@@ -1,7 +1,43 @@
 {
- "updated_at": "2026-12-17T06:57:51+00:00",
- "count": 81,
+ "updated_at": "2026-12-18T06:21:26+00:00",
+ "count": 83,
  "jobs": [
+  {
+   "id": "az_6007651743",
+   "title": "Data Analyst",
+   "company": "Sova Health",
+   "location": "India, India",
+   "type": "permanent",
+   "posted": "2026-12-17",
+   "description": "About the Opportunity - This role is for a Data Analyst at Sova Wednesday Health India Pvt. Ltd., based in Gurugram. The position supports business decision-making through data collection, analysis, and visualization, enabling teams to track performance and identify growth opportunities. Role & Responsibilities - Prepare and maintain daily, weekly, and monthly business performance reports. - Collect, clean, validate, and consolidate data from multiple sources. - Develop and maintain dashboards …",
+   "apply_url": "https://www.adzuna.in/details/6007651743?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data analyst"
+  },
+  {
+   "id": "az_6006480546",
+   "title": "Data Analyst",
+   "company": "JobsBuddy",
+   "location": "Verna, South Goa, India",
+   "type": "permanent",
+   "posted": "2026-12-16",
+   "description": "We’re Hiring: Data Analyst Location: Margao, Goa Salary: ₹20,000/month * Qualification: Graduate in a relevant field * Key Skills: Advanced Excel, data cleaning & reporting, MIS dashboards (SQL / Power BI is a plus) * Key Role: Data collection & validation, MIS reporting, trend analysis, and supporting business decisions. Immediate Interview Selection & Joining Those interested job seekers, Feel free to contact us on 91 9404921863 & Please send your updated CV on apurva@goen.in",
+   "apply_url": "https://www.adzuna.in/details/6006480546?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data analyst"
+  },
+  {
+   "id": "az_6004792864",
+   "title": "Data Analyst",
+   "company": "Smiths Group",
+   "location": "Pune, Maharashtra, India",
+   "type": "",
+   "posted": "2026-12-15",
+   "description": "Job Description We are looking for a skilled Power BI Developer / Data Analyst with 5–8 years of experience to design, develop, and maintain scalable data models and dashboards. The role involves working closely with business stakeholders to translate requirements into insightful analytics solutions that support decision-making. Key Responsibilities: Design, develop, and deploy interactive dashboards and reports using Power BI Build robust data models using star schema / dimensional modeling pr…",
+   "apply_url": "https://www.adzuna.in/details/6004792864?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data analyst"
+  },
   {
    "id": "az_6003041425",
    "title": "Machine Learning Engineer",
@@ -961,18 +997,6 @@
    "apply_url": "https://www.adzuna.in/details/5951720189?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data analyst"
-  },
-  {
-   "id": "az_5950768619",
-   "title": "Data Engineer",
-   "company": "Next-Link",
-   "location": "Immedihalli, Bangalore, India",
-   "type": "contract",
-   "posted": "2026-11-02",
-   "description": "Job Overview Nextlink is seeking for a Data Engineer with strong expertise in Palantir Foundry, Python, and PySpark to design, develop, and maintain scalable data engineering solutions. The ideal candidate will have hands-on experience with Foundry Ontology, data pipelines, modular applications, and end-to-end data solution implementation, along with a solid understanding of data engineering principles and distributed computing. Key Responsibilities 1. Palantir Foundry Platform Expertise Develo…",
-   "apply_url": "https://www.adzuna.in/details/5950768619?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data engineer"
   }
  ]
 }
