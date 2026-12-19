@@ -1,7 +1,43 @@
 {
- "updated_at": "2026-12-18T06:21:26+00:00",
- "count": 83,
+ "updated_at": "2026-12-19T05:59:23+00:00",
+ "count": 86,
  "jobs": [
+  {
+   "id": "az_6010058487",
+   "title": "Data Analyst",
+   "company": "Acme Services Private Limited",
+   "location": "Richmond Town, Bangalore, India",
+   "type": "",
+   "posted": "2026-12-19",
+   "description": "Job Description: Develop, maintain, and monitor data pipelines using Python and SQL. Perform ETL/ELT operations, including data extraction, transformation, and loading. Integrate data from multiple sources into databases and cloud platforms. Perform data cleansing, validation, and quality checks. Write and optimize SQL queries for efficient data processing. Monitor data workflows, identify failures, and troubleshoot pipeline issues. Automate repetitive data processing tasks using Python scripts…",
+   "apply_url": "https://www.adzuna.in/details/6010058487?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data analyst"
+  },
+  {
+   "id": "az_6010123971",
+   "title": "MLOps Engineer",
+   "company": "NielsenIQ",
+   "location": "Pune, Maharashtra, India",
+   "type": "",
+   "posted": "2026-12-19",
+   "description": "Job Description We are seeking an experienced ML Engineer with 4 years of professional experience in software development to join our team. The ideal candidate has a strong foundation in software engineering principles, best practices, and solid knowledge of Object-Oriented Programming (OOP) fundamentals. As an ML Engineer, you will play a key role in developing, engineering, and maintaining high quality software solutions, working on Machine Learning projects that drive innovation across the o…",
+   "apply_url": "https://www.adzuna.in/details/6010123971?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "mlops engineer"
+  },
+  {
+   "id": "az_6008696009",
+   "title": "Data Analyst",
+   "company": "Trigent Software Private Limited",
+   "location": "Calico Mills, Ahmedabad, India",
+   "type": "",
+   "posted": "2026-12-18",
+   "description": "Job Description: Mandatory Skills Basic Knowledge working at customer sites ( Oil & Gas , Chemical , Steel etc) Additional Information: Industrial domain knowledge is specified in the requisition. Data Collection & Analysis: Experience in collecting, validating, and analyzing customer installation data. Industrial Domain Knowledge: Basic understanding of Oil & Gas, Chemical, and Steel industries, including experience working at customer sites.",
+   "apply_url": "https://www.adzuna.in/details/6008696009?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data analyst"
+  },
   {
    "id": "az_6007651743",
    "title": "Data Analyst",
@@ -303,18 +339,6 @@
    "category": "mlops engineer"
   },
   {
-   "id": "az_5986633954",
-   "title": "Data Analyst",
-   "company": "Acme Services Private Limited",
-   "location": "Richmond Town, Bangalore, India",
-   "type": "",
-   "posted": "2026-12-03",
-   "description": "Job Description: Extract, clean, transform, and analyse large datasets using SQL and Python. Write and optimise complex SQL queries involving joins, aggregations, and data manipulation. Perform data cleansing, validation, and exploratory data analysis using Python (Pandas, NumPy). Define, track, and analyse business KPIs and performance metrics. Develop and maintain data models, including dimensional modelling. Identify data quality issues, trends, patterns, and actionable insights. Create inte…",
-   "apply_url": "https://www.adzuna.in/details/5986633954?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data analyst"
-  },
-  {
    "id": "az_5987576439",
    "title": "Data Engineer",
    "company": "Weekday AI",
@@ -601,6 +625,18 @@
    "apply_url": "https://www.adzuna.in/details/5978681925?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data engineer"
+  },
+  {
+   "id": "az_5978298996",
+   "title": "MLOPS Engineer",
+   "company": "Cognizant",
+   "location": "Coimbatore, Tamil Nadu, India",
+   "type": "",
+   "posted": "2026-11-25",
+   "description": "Role: MLOPS Engineer Location: Pan India Experience: 6 to 15 Years Notice Period : Immediate to 90 days Mode of Interview : In-Person Key Words -Skillset AWS SageMaker, Azure ML Studio, GCP Vertex AI PySpark, Azure Databricks MLFlow, KubeFlow, AirFlow, Github Actions, AWS CodePipeline Kubernetes, AKS, Terraform, Fast API Responsibilities Model Deployment, Model Monitoring, Model Retraining Deployment pipeline, Inference pipeline, Monitoring pipeline, Retraining pipeline Drift Detection, Data Dr…",
+   "apply_url": "https://www.adzuna.in/details/5978298996?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "mlops engineer"
   },
   {
    "id": "az_5976873818",
@@ -927,6 +963,18 @@
    "category": "data engineer"
   },
   {
+   "id": "az_5956304619",
+   "title": "MLOps Engineer",
+   "company": "Infosys Limited",
+   "location": "Bangalore, Karnataka, India",
+   "type": "",
+   "posted": "2026-11-07",
+   "description": "Job Description: We are seeking an experienced MLOps Engineer with strong expertise in deploying managing and optimizing machine learning workloads in production environments This role is primarily focused on MLOps 60 supported by AWS Cloud 25 and DevOps 15 capabilities The ideal candidate will have hands on ownership of the end to end ML lifecycle including model training deployment monitoring automation performance optimization and retraining Strong experience with AWS services CI CD pipeline…",
+   "apply_url": "https://www.adzuna.in/details/5956304619?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "mlops engineer"
+  },
+  {
    "id": "az_5954657965",
    "title": "Tech Lead - Python Developer",
    "company": "Aristocrat",
@@ -983,18 +1031,6 @@
    "posted": "2026-11-04",
    "description": "LOCATION Bhubaneswar, Odisha EXPERIENCE 3–5 years EMPLOYMENT TYPE Full-time About the Role Our platform delivers data-driven insights to customers. We are looking for a statistically strong analyst to improve the quality of those insights and help customers get real value from them. You will work on large, real-world datasets, apply sound statistical methods to separate meaningful patterns from noise, and turn your findings into clear recommendations for customers and internal teams. The role s…",
    "apply_url": "https://www.adzuna.in/details/5952154196?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data analyst"
-  },
-  {
-   "id": "az_5951720189",
-   "title": "Data Analyst",
-   "company": "H&M",
-   "location": "India, India",
-   "type": "",
-   "posted": "2026-11-03",
-   "description": "Job Description WHAT YOU’LL DO ​ As a Data Analyst, you are responsible for transforming data into actionable insights that support business decisions and drive performance. You collect, analyse, and interpret complex datasets, develop reports and dashboards, and identify trends, patterns, and opportunities for improvement. Working closely with stakeholders across functions, you ensure data accuracy. Collect, clean, validate, and analyse data from multiple sources. Use Python or R for data anal…",
-   "apply_url": "https://www.adzuna.in/details/5951720189?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data analyst"
   }
