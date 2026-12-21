@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T05:57:46+00:00",
+ "updated_at": "2026-12-21T06:59:46+00:00",
  "count": 86,
  "jobs": [
   {
@@ -39,6 +39,18 @@
    "category": "data analyst"
   },
   {
+   "id": "az_6009887913",
+   "title": "Machine Learning Engineer",
+   "company": "Weekday AI",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-12-18",
+   "description": "' Experience: 5 yrs Location: Bengaluru, Karnataka, India As a Machine Learning Engineer, you will take ownership of designing, executing, and scaling high-impact initiatives across the organization. Working closely with cross-functional engineering, product, and business teams in Bengaluru, Karnataka, India, you will leverage expertise in Deep Learning, Computer Vision, Vision Language Models to deliver measurable outcomes and maintain operational excellence. Requirements • Lead end-…",
+   "apply_url": "https://www.adzuna.in/details/6009887913?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "machine learning engineer"
+  },
+  {
    "id": "az_6007651743",
    "title": "Data Analyst",
    "company": "Sova Health",
@@ -61,6 +73,18 @@
    "apply_url": "https://www.adzuna.in/details/6007091057?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data engineer"
+  },
+  {
+   "id": "az_6008033496",
+   "title": "Machine Learning Engineer",
+   "company": "Aqilea",
+   "location": "Bangalore, Karnataka, India",
+   "type": "",
+   "posted": "2026-12-17",
+   "description": "Company Description Aqilea is an IT and engineering consulting partner that helps companies get more out of their technology and operations. With teams in Stockholm and Bangalore, we work closely with our clients to build solutions that fit their needs - from software development, AI and infrastructure engineering to industrial automation and embedded systems. We combine strong technical expertise with a practical, business-focused approach to help organizations modernize, improve security, and…",
+   "apply_url": "https://www.adzuna.in/details/6008033496?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "machine learning engineer"
   },
   {
    "id": "az_6006480546",
@@ -217,18 +241,6 @@
    "apply_url": "https://www.adzuna.in/land/ad/5993898781?se=PlfnpPzy8RGAAYwZlutOrQ&utm_medium=api&utm_source=76e676fd&v=575ED2692BE45B3C4FE49802B0F295510B1E0BCA",
    "source": "Adzuna",
    "category": "data scientist"
-  },
-  {
-   "id": "az_5994391800",
-   "title": "Machine Learning Engineer",
-   "company": "Weekday AI",
-   "location": "India, India",
-   "type": "",
-   "posted": "2026-12-08",
-   "description": "This role is for one of Weekday’s clients Salary range: Rs 2000000 - Rs 2500000 (ie INR 20 - 25 LPA) Min Experience: 3 years Location: Remote (India) JobType: full-time We are seeking a Machine Learning Engineer with 3 years of experience to design and deploy scalable ML solutions for document intelligence, NLP, and computer vision. This remote, full-time position focuses on converting experimental models into production-ready systems that automate workflows and extract insights from unstructur…",
-   "apply_url": "https://www.adzuna.in/details/5994391800?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "machine learning engineer"
   },
   {
    "id": "az_5994801567",
@@ -1021,18 +1033,6 @@
    "apply_url": "https://www.adzuna.in/details/5955047273?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "python developer"
-  },
-  {
-   "id": "az_5953363518",
-   "title": "Generative AI Engineer",
-   "company": "Evnek Technologies Pvt Ltd",
-   "location": "Immedihalli, Bangalore, India",
-   "type": "contract",
-   "posted": "2026-11-05",
-   "description": "Job Opening: Junior Generative AI Engineer Job Location: Bengaluru (Preffer only Bengaluru based candidate) Experience: 0–1 Year Notice Period: Immediate Joiner About the Role We are looking for a passionate and enthusiastic AI Engineer with 0–1 year of experience to join our growing AI team. The ideal candidate should have a strong foundation in Python, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Generative AI technologies. Fresh graduates with hands-on AI/GenAI pro…",
-   "apply_url": "https://www.adzuna.in/details/5953363518?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "generative ai engineer"
   }
  ]
 }
