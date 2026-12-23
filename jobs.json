@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T07:24:09+00:00",
- "count": 83,
+ "updated_at": "2026-12-23T06:57:19+00:00",
+ "count": 80,
  "jobs": [
   {
    "id": "az_6010058487",
@@ -961,42 +961,6 @@
    "apply_url": "https://www.adzuna.in/details/5960996978?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "generative ai engineer"
-  },
-  {
-   "id": "az_5956258951",
-   "title": "SENIOR DATA ENGINEER",
-   "company": "TE Connectivity",
-   "location": "Bangalore, Karnataka, India",
-   "type": "",
-   "posted": "2026-11-07",
-   "description": "This job is with TE Connectivity, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Overview We are seeking a skilled AI Data Engineer to design, develop, and maintain scalable, secure, and production-ready data solutions that enable…",
-   "apply_url": "https://www.adzuna.in/land/ad/5956258951?se=DlJkheHb8RGMj86c16zqBQ&utm_medium=api&utm_source=76e676fd&v=AA63141F15E613FFDC40B35CB7C20B40132CCC24",
-   "source": "Adzuna",
-   "category": "data engineer"
-  },
-  {
-   "id": "az_5955971955",
-   "title": "Data Engineer",
-   "company": "Innova software Services Inc",
-   "location": "India, India",
-   "type": "",
-   "posted": "2026-11-07",
-   "description": "Job Description: Data Engineer Cloud Migration Role Overview We are looking for a skilled Data Engineer with 3 years of experience in data engineering and cloud-based data migration. The ideal candidate should have strong hands-on experience with Google BigQuery, Python, SQL, and Airflow/Cloud Composer , along with the ability to develop and support data pipelines, execute migration activities, and provide production support. Key Responsibilities 1. Data Engineering & Cloud Migration Design, de…",
-   "apply_url": "https://www.adzuna.in/details/5955971955?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data engineer"
-  },
-  {
-   "id": "az_5956304619",
-   "title": "MLOps Engineer",
-   "company": "Infosys Limited",
-   "location": "Bangalore, Karnataka, India",
-   "type": "",
-   "posted": "2026-11-07",
-   "description": "Job Description: We are seeking an experienced MLOps Engineer with strong expertise in deploying managing and optimizing machine learning workloads in production environments This role is primarily focused on MLOps 60 supported by AWS Cloud 25 and DevOps 15 capabilities The ideal candidate will have hands on ownership of the end to end ML lifecycle including model training deployment monitoring automation performance optimization and retraining Strong experience with AWS services CI CD pipeline…",
-   "apply_url": "https://www.adzuna.in/details/5956304619?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "mlops engineer"
   }
  ]
 }
