@@ -1,7 +1,31 @@
 {
- "updated_at": "2026-12-23T06:57:19+00:00",
- "count": 80,
+ "updated_at": "2026-12-24T07:10:51+00:00",
+ "count": 82,
  "jobs": [
+  {
+   "id": "az_6018706638",
+   "title": "Python Developer@",
+   "company": "Horigine Consulting Pvt. Ltd",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-12-24",
+   "description": "Job Positing(VMS) ID Job Seeker ID Uploaded on VMS (Yes/No) Date of Uploading on VMS Source From (Partner) Skill Name Phone No E-mail ID Total Exp Relevant Exp Currently Working with Current Location Preferred Location Notice Period Expected PO VMS ID Local Skill Location Local grade CGEMJP00367684 Python DeveloperFATE9B Bangalore B Job Description Python GenAI Developer We are looking for enthusiastic and innovative fresh graduates who are passionate about Python development, Generative AI, Ag…",
+   "apply_url": "https://www.adzuna.in/details/6018706638?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "python developer"
+  },
+  {
+   "id": "az_6018717809",
+   "title": "Python Developer",
+   "company": "Weekday AI",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-12-24",
+   "description": "' : - ( - ) Experience: 10 yrs Location: NCR As a Python Developer specializing in airline operations, you will design, build, and maintain robust backend services and data pipelines that power critical crew scheduling and flight management systems. You will collaborate closely with operations teams to translate complex airline workflows into scalable Python applications, ensuring high availability and performance for real-time crew allocation and regulatory compliance. Your exper…",
+   "apply_url": "https://www.adzuna.in/details/6018717809?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "python developer"
+  },
   {
    "id": "az_6010058487",
    "title": "Data Analyst",
