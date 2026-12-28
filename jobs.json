@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T06:55:59+00:00",
- "count": 82,
+ "updated_at": "2026-12-28T07:51:51+00:00",
+ "count": 79,
  "jobs": [
   {
    "id": "az_6018706638",
@@ -947,42 +947,6 @@
    "posted": "2026-11-14",
    "description": "This job is with WTW, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Description About The Company: WTW (NASDAQ: WTW) is in the business of people, risk and capital. With roots dating to 1828, our company has over 45,000 colleagues serving more than 140 countries and markets. Our values – client focus, teamwork, integrity, respect and excellence – underlie all that we do, including how w…",
    "apply_url": "https://www.adzuna.in/land/ad/5966140249?se=9Cd6t5Hh8RG3UKJUaLg__w&utm_medium=api&utm_source=76e676fd&v=3142F6F66475C4FC71F0F6690AAAEDABC8E408CF",
-   "source": "Adzuna",
-   "category": "data engineer"
-  },
-  {
-   "id": "az_5963175024",
-   "title": "Data Engineer",
-   "company": "Sago",
-   "location": "India, India",
-   "type": "",
-   "posted": "2026-11-12",
-   "description": "We are looking for a Data Engineer with 2–5 years of experience to design, build, and maintain reliable data pipelines and analytics-ready datasets. The ideal candidate will have strong SQL and Python or PySpark skills, hands-on experience with cloud data platforms, and the ability to troubleshoot data-quality, performance, and production issues independently. Key Responsibilities · Design, develop, and maintain scalable ETL and ELT pipelines for batch and scheduled data processing. · Build and…",
-   "apply_url": "https://www.adzuna.in/details/5963175024?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data engineer"
-  },
-  {
-   "id": "az_5963127076",
-   "title": "Data Engineer",
-   "company": "Nemetschek India",
-   "location": "Hyderabad, Telangana, India",
-   "type": "",
-   "posted": "2026-11-12",
-   "description": "Job Description Key Responsibilities Design and maintain ELT pipelines using Dataform, SQLX, and BigQuery. Implement Bronze, Silver, and Gold data layers and dimensional data models. Develop incremental models, reusable JavaScript functions, assertions, and workflow configurations in Dataform. Optimize BigQuery SQL, partitioning, clustering, query performance, and compute and storage costs. Build and maintain CDC pipelines using Datastream, including handling updates, deletes, and schema evolut…",
-   "apply_url": "https://www.adzuna.in/details/5963127076?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data engineer"
-  },
-  {
-   "id": "az_5962753354",
-   "title": "Data Engineer",
-   "company": "Articore Group",
-   "location": "India, India",
-   "type": "",
-   "posted": "2026-11-12",
-   "description": "Articore is a global ecommerce / marketplace company that owns Redbubble and TeePublic — platforms that enable independent artists and creators worldwide to sell their designs on products like apparel, accessories, and home décor. It’s a strong opportunity to work on high-scale engineering problems, global product ecosystems, and creator-focused commerce platforms with an international team.They are now expanding engineering capabilities in Gurugram India, making it an exciting opportunity to w…",
-   "apply_url": "https://www.adzuna.in/details/5962753354?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data engineer"
   }
