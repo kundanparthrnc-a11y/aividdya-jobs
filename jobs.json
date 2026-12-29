@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-28T07:51:51+00:00",
- "count": 79,
+ "updated_at": "2026-12-29T07:57:32+00:00",
+ "count": 80,
  "jobs": [
+  {
+   "id": "az_6024139242",
+   "title": "Data Engineer",
+   "company": "ToolChowk",
+   "location": "India, India",
+   "type": "permanent",
+   "posted": "2026-12-29",
+   "description": "ToolChowk (toolchowk.com) is a website with 980 free online tools for PDFs, images, exams, tax and small business. We are looking for data engineers. Freshers can apply. What you will do: Write and test jobs that collect, clean and load data Work with SQL databases Check that the data is correct and complete Fix bugs and explain what you changed What we look for: Good basics: SQL and Python Some practice with moving and cleaning data (college or personal projects count) Git, and code you can sh…",
+   "apply_url": "https://www.adzuna.in/details/6024139242?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data engineer"
+  },
   {
    "id": "az_6018706638",
    "title": "Python Developer@",
