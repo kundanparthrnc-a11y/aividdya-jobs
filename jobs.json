@@ -1,7 +1,19 @@
 {
- "updated_at": "2026-12-30T07:43:36+00:00",
+ "updated_at": "2026-12-31T07:46:45+00:00",
  "count": 79,
  "jobs": [
+  {
+   "id": "az_6025631065",
+   "title": "Generative AI Engineer",
+   "company": "Persistent Systems",
+   "location": "Pune, Maharashtra, India",
+   "type": "",
+   "posted": "2026-12-30",
+   "description": "About Persistent We are an AI-led, platform-driven Digital Engineering and Enterprise Modernization partner, combining deep technical expertise and industry experience to help our clients anticipate what?s next. Our offerings and proven solutions create a unique competitive advantage for our clients by giving them the power to see beyond and rise above. We work with many industry-leading organizations across the world, including 18 of the Fortune 50 companies, 7 of the 10 top US banks, 9 of the…",
+   "apply_url": "https://www.adzuna.in/details/6025631065?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "generative ai engineer"
+  },
   {
    "id": "az_6024139242",
    "title": "Data Engineer",
@@ -937,18 +949,6 @@
    "apply_url": "https://www.adzuna.in/land/ad/5967593804?se=nBOLPoXv8RG51uW_LYUcsg&utm_medium=api&utm_source=76e676fd&v=7B276ADA4346C103A5A29CE746DA0AF0F0151A06",
    "source": "Adzuna",
    "category": "data analyst"
-  },
-  {
-   "id": "az_5966478742",
-   "title": "Python Developer",
-   "company": "Blumetra",
-   "location": "Hyderabad, Telangana, India",
-   "type": "permanent",
-   "posted": "2026-11-15",
-   "description": "Job Description – Python Developer Position: Python Developer Experience: 4–5 Years Location: Hyderabad Employment Type: Full-Time Job Summary We are looking for a skilled Python Developer with 4–5 years of experience in designing, developing, and maintaining scalable applications using Python. The ideal candidate should have strong programming fundamentals, experience in developing REST APIs, and hands-on exposure to CI/CD pipelines, automation, and DevOps practices. The candidate will be resp…",
-   "apply_url": "https://www.adzuna.in/details/5966478742?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "python developer"
   }
  ]
 }
