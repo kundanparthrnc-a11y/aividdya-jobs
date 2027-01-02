@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T07:57:23+00:00",
+ "updated_at": "2027-01-02T07:36:37+00:00",
  "count": 78,
  "jobs": [
   {
@@ -25,6 +25,18 @@
    "apply_url": "https://www.adzuna.in/details/6024139242?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data engineer"
+  },
+  {
+   "id": "az_6024548443",
+   "title": "Data Analyst",
+   "company": "Gathern",
+   "location": "India, India",
+   "type": "",
+   "posted": "2026-12-29",
+   "description": "JOB PURPOSE: Gathern is growing fast, and every team needs accurate, reliable data to make the right decisions. We are hiring a Data Analyst to be a trusted partner to our stakeholders: someone who understands how the business works, answers their questions on time and helps them understand their numbers through clear Metabase dashboards. Beyond answering questions, this person will spot trends, problems and opportunities in the data, so decisions at Gathern are based on facts, not guesses. The…",
+   "apply_url": "https://www.adzuna.in/details/6024548443?utm_medium=api&utm_source=76e676fd",
+   "source": "Adzuna",
+   "category": "data analyst"
   },
   {
    "id": "az_6018706638",
@@ -925,18 +937,6 @@
    "apply_url": "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=76e676fd",
    "source": "Adzuna",
    "category": "data analyst"
-  },
-  {
-   "id": "az_5969063229",
-   "title": "Data Engineer",
-   "company": "Datamatics Technologies",
-   "location": "Bangalore, Karnataka, India",
-   "type": "",
-   "posted": "2026-11-17",
-   "description": "Location: UAE-based (Travel required) Duration: 6-month assignment Summary (Data Engineer) Timely, reliable data pipelines are what turn a platform design into business value. The Data Engineer builds and operates the pipelines that move data from source systems into the lakehouse and on to analytics and AI consumers, ensuring that the pipelines are automated, performant, secure and governed. The role works alongside the data architect, data quality engineer, business analysts and AI engineers,…",
-   "apply_url": "https://www.adzuna.in/details/5969063229?utm_medium=api&utm_source=76e676fd",
-   "source": "Adzuna",
-   "category": "data engineer"
   }
  ]
 }
